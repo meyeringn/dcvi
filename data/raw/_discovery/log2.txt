@@ -1,4 +1,0 @@
-OK summary file listing
-FAIL b18130 head: HTTPError: HTTP Error 404: Not Found
-OK nri
-OK city layers
