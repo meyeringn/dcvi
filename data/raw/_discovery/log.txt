@@ -1,0 +1,8 @@
+OK 200 318050 census-S1810-vars.json https://api.census.gov/data/2024/acs/acs5/subject/groups/S1810.json
+FAIL census-B18130-vars.json: HTTPError: HTTP Error 404: Not Found https://api.census.gov/data/2024/acs/acs5/groups/B18130.json
+OK 200 8764 census-test-query.json https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S1810_C03_001E&for=tract:*&in=state:42%20county:101
+OK 200 605550 agol-nri.json https://www.arcgis.com/sharing/rest/search?f=json&num=25&q=%22National%20Risk%20Index%22%20Census%20Tracts%20type%3A%22Feature%20Service%22
+OK 200 18789 agol-cooling.json https://www.arcgis.com/sharing/rest/search?f=json&num=25&q=Philadelphia%20cooling%20centers
+OK 200 123253 agol-hospitals.json https://www.arcgis.com/sharing/rest/search?f=json&num=25&q=Philadelphia%20hospitals
+FAIL odp-cooling.json: HTTPError: HTTP Error 404: Not Found https://opendataphilly.org/api/3/action/package_search?q=cooling
+FAIL fema-nri-page.html: HTTPError: HTTP Error 403: Forbidden https://hazards.fema.gov/nri/data-resources
