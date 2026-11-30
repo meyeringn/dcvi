@@ -1,0 +1,19 @@
+name: discover
+on:
+  push:
+    branches: [build/philadelphia-dcvi]
+    paths: [scripts/discover.py]
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/discover.py
+        env:
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
+      - run: |
+          git config user.name "dcvi-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ && git commit -m "discovery results" && git push
