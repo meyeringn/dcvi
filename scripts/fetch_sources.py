@@ -29,7 +29,9 @@ NRI = "https://services.arcgis.com/XG15cJAlne2vxtgt/arcgis/rest/services/Nationa
 EJI = "https://onemap.cdc.gov/onemapservices/rest/services/EJI/EJI_2024_Data_Service/MapServer/0"
 SVI = "https://onemap.cdc.gov/onemapservices/rest/services/SVI/CDC_ATSDR_Social_Vulnerability_Index_2022_USA/MapServer/2"
 CITY = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/"
-CITY_LAYERS = {"cooling_sites": "Warming_Cooling_Sites_pub", "hospitals": "Hospitals"}
+CITY_LAYERS = {"cooling_sites": "Warming_Cooling_Sites_pub", "hospitals": "Hospitals", "libraries": "library_locations"}
+# CMS Hospital General Information (Care Compare), filtered to Philadelphia.
+CMS = "https://data.cms.gov/provider-data/api/1/datastore/query/xubh-q36u/0"
 
 
 def log(msg):
@@ -86,7 +88,9 @@ def read_shells():
     out = {}
     with open_url(SHELLS) as r:
         text = io.TextIOWrapper(r, encoding="latin-1")
-        header = text.readline().rstrip("\n").split("\t")
+        first = text.readline().rstrip("\n")
+        delim = "|" if first.count("|") > first.count("\t") else "\t"
+        header = first.split(delim)
         idx = {h.strip().lower(): i for i, h in enumerate(header)}
         log(f"shell columns: {header}")
         ti = idx.get("table id", 0)
@@ -94,7 +98,7 @@ def read_shells():
         li = next(i for h, i in idx.items() if h == "label" or h == "stub")
         ii = next((i for h, i in idx.items() if "indent" in h), None)
         for line in text:
-            parts = line.rstrip("\n").split("\t")
+            parts = line.rstrip("\n").split(delim)
             if len(parts) <= max(ti, ui, li) or parts[ti].strip() not in want:
                 continue
             label = parts[li].strip()
@@ -245,11 +249,30 @@ def fetch_city():
         step(f"city {name}", run)
 
 
+def fetch_cms():
+    rows, offset = [], 0
+    while True:
+        q = {"conditions[0][property]": "citytown", "conditions[0][value]": "PHILADELPHIA", "conditions[0][operator]": "=",
+             "conditions[1][property]": "state", "conditions[1][value]": "PA", "conditions[1][operator]": "=",
+             "limit": "200", "offset": str(offset)}
+        d = get_json(CMS + "?" + urllib.parse.urlencode(q))
+        page = d.get("results", [])
+        rows += page
+        if len(page) < 200:
+            break
+        offset += 200
+    keep = ["facility_id", "facility_name", "address", "citytown", "zip_code", "hospital_type", "emergency_services"]
+    save("cms-hospitals-philadelphia.json", {"source": CMS, "retrieved": time.strftime("%Y-%m-%d"),
+                                             "rows": [{k: r.get(k) for k in keep} for r in rows]})
+    log(f"saved {len(rows)} CMS hospitals in Philadelphia ({sum(1 for r in rows if (r.get('emergency_services') or '').lower() == 'yes')} with emergency services)")
+
+
 if __name__ == "__main__":
     LOG.write_text("")
     log("=== start ===")
     step("nri", fetch_nri)
     step("cdc", fetch_cdc)
     fetch_city()
+    step("cms", fetch_cms)
     step("acs", fetch_acs)
     log("=== end ===")
