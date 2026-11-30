@@ -2,7 +2,7 @@
 
 > *Disabled people are among the most climate-vulnerable populations in the United States — yet almost no climate adaptation frameworks treat disability as a primary variable. This project aims to change that.*
 
-[![Status](https://img.shields.io/badge/status-in%20development-yellow)](https://github.com/meyeringn/dcvi)
+[![Status](https://img.shields.io/badge/status-Philadelphia%20scores%20published-green)](https://github.com/meyeringn/dcvi)
 [![Audience](https://img.shields.io/badge/audience-policy%20%26%20government-blue)](https://github.com/meyeringn/dcvi)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -22,7 +22,7 @@ The goal: give planners, policymakers, and climate equity advocates a replicable
 
 When Hurricane Katrina struck New Orleans in 2005, people with disabilities died at disproportionate rates. When Texas experienced its 2021 grid failure, Disabled residents who depended on powered medical equipment were among the first to die. When extreme heat events strike cities, Disabled people — particularly those with mobility impairments, chronic illness, or limited access to transportation — face barriers to reaching cooling centers that their non-disabled neighbors do not.
 
-Despite this, **most federal and municipal climate adaptation frameworks do not disaggregate vulnerability data by disability status.** FEMA’s Social Vulnerability Index (SVI) includes a disability variable, but it is weighted equally among 15 other indicators — not surfaced as a priority dimension.
+Despite this, **most federal and municipal climate adaptation frameworks do not disaggregate vulnerability data by disability status.** CDC/ATSDR’s Social Vulnerability Index (SVI) includes a disability variable, but it is weighted equally among 15 other indicators — not surfaced as a priority dimension.
 
 The DCVI treats disability as a **first-class variable** in climate vulnerability analysis.
 
@@ -63,13 +63,29 @@ The DCVI scores each census tract on three dimensions, then produces a composite
 |% rental housing (housing instability proxy)  |ACS 5-Year Estimates         |15%   |
 |Healthcare coverage rate                      |ACS 5-Year Estimates         |10%   |
 
+### How v0.2 builds each variable
+
+|Dimension|Variable|Data actually used (v0.2)|
+|---|---|---|
+|DPS|Any disability, ambulatory, self-care, independent living|ACS 2020–2024 5-year, tables B18101, B18105, B18106, B18107 (Census summary files), ranked against every U.S. tract|
+|DPS|Disabled residents below poverty|ACS 2020–2024, table C18130, ranked nationally|
+|CHES|Heat wave and flood expected annual loss|FEMA National Risk Index scores (heat wave; the higher of inland and coastal flooding)|
+|CHES|Wildfire and winter weather risk|FEMA National Risk Index risk scores|
+|CHES|Urban Heat Island intensity|**Not yet included.** No national tract-level dataset is reachable by the pipeline yet, so the other four CHES weights are scaled up to sum to 100%.|
+|ACS|No vehicle|CDC/ATSDR SVI 2022 national percentile|
+|ACS|Distance to nearest cooling site|City of Philadelphia warming/cooling sites marked as cooling sites, plus all 54 Free Library branches; straight-line km from tract center, ranked within Philadelphia|
+|ACS|Distance to nearest emergency department|The City EMS *Philadelphia Receiving Hospitals Capabilities List* (March 2026), adult hospitals only (pediatric-only and maternity hospitals excluded), including the four just outside the city line; ranked within Philadelphia|
+|ACS|Broadband, renters, health coverage|CDC/ATSDR EJI 2024 national percentiles (no internet, renter households, uninsured)|
+
+Every variable is a 0–100 percentile where higher means more vulnerable. See `docs/philly_methodology_notes.md` and `docs/findings_philadelphia.md`.
+
 ### Composite DCVI Score
 
 ```
 DCVI = (DPS × 0.40) + (CHES × 0.35) + (ACS × 0.25)
 ```
 
-Scores are normalized 0–100 at the national level. Tracts are then classified:
+Each dimension is a weighted average of 0–100 percentiles (national, except the two Philadelphia distance measures). Tracts are then classified:
 
 |DCVI Score|Tier      |Interpretation                                                   |
 |----------|----------|-----------------------------------------------------------------|
@@ -85,14 +101,18 @@ Scores are normalized 0–100 at the national level. Tracts are then classified:
 
 Philadelphia offers a high-stakes case study: it is one of the most rapidly warming cities on the East Coast, has a Disabled population of approximately **300,000 residents** (ACS 2022), and faces concentrated poverty and aging housing stock in the same neighborhoods where disability prevalence is highest.
 
-Preliminary analysis identifies the following Philadelphia zip codes as likely **Critical or High DCVI tier** based on available ACS and FEMA NRI data:
+Before any scores existed, the project predicted that these Philadelphia ZIP codes would be **Critical or High DCVI tier**. **The v0.2 scores confirm all four as High** (population-weighted DCVI: 19132: 71.8, 19133: 72.9, 19143: 67.2, 19134: 73.2):
 
 - **19132** (North Philadelphia West) — high disability prevalence, elevated heat risk, low vehicle access
 - **19133** (North Philadelphia East / Kensington) — high disability + poverty concentration, limited cooling infrastructure
 - **19143** (Southwest Philadelphia / Kingsessing) — significant ambulatory disability, heat island intensity
 - **19134** (Port Richmond / Fishtown North) — aging population, high renter concentration, flood exposure
 
-> 📌 *Full tract-level scoring for Philadelphia will be published in a subsequent release. See `/docs/philly_methodology_notes.md` for data sourcing details.*
+### v0.2 results (November 2026)
+
+All **388 Philadelphia census tracts with residents** are scored: 12 Critical, 242 High, 119 Moderate, 14 Low, 1 Minimal. The highest compound risk is in Penrose (Southwest Philadelphia), Elmwood, Juniata Park, Grays Ferry and West Parkside. The median tract is 1.7 km from the nearest adult emergency department; 44 tracts are more than 3 km away. Full tables: [`docs/findings_philadelphia.md`](docs/findings_philadelphia.md). Data: [`data/dcvi-philadelphia.csv`](data/dcvi-philadelphia.csv).
+
+**Validation:** the ACS disability percentages match CDC's independent EJI estimates for the same tracts (correlation 0.88). Rebuilding from the committed snapshots reproduces every score exactly, and 10 automated tests check the math and the data.
 
 -----
 
@@ -120,19 +140,24 @@ The DCVI Adaptive Capacity dimension feeds directly into the **ClimateReady Scor
 
 ```
 dcvi/
-├── README.md                        # This file
-├── docs/
-│   ├── data_dictionary.md           # Variable definitions and data sources
-│   ├── philly_methodology_notes.md  # Philadelphia-specific sourcing notes
-│   └── policy_brief_draft.md        # Draft policy brief for government audiences
+├── README.md
+├── scripts/
+│   ├── fetch_sources.py          # Downloads Census, FEMA, CDC and City data (runs on GitHub Actions; no API keys)
+│   └── build_dcvi.py             # Scores every tract and writes the findings page
+├── config/receiving_hospitals.csv  # City EMS receiving-hospital list with addresses
 ├── data/
-│   ├── schema/
-│   │   └── dcvi_tract_schema.csv    # Expected data schema for tract-level input
-│   └── sample/
-│       └── philly_sample_tracts.csv # Sample data for 10 Philadelphia tracts
-└── notebooks/
-    └── 01_dcvi_methodology_walkthrough.ipynb  # Methodology notebook (in development)
+│   ├── dcvi-philadelphia.csv     # One row per tract: score, tier, dimensions, every input
+│   ├── dcvi-philadelphia.json    # Same data plus ZIP code summaries
+│   ├── raw/                      # Philadelphia source snapshots + fetch log
+│   └── schema/                   # Original tract schema
+├── docs/
+│   ├── findings_philadelphia.md  # Generated results
+│   ├── data_dictionary.md · philly_methodology_notes.md · policy_brief_draft.md
+├── tests/test_dcvi.py
+└── .github/workflows/            # Quarterly data refresh and tests
 ```
+
+Rebuild offline: `python3 scripts/build_dcvi.py`. Re-download everything: `python3 scripts/fetch_sources.py && python3 scripts/build_dcvi.py`. Tests: `python3 -m unittest discover tests`.
 
 -----
 
