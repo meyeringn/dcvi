@@ -1,0 +1,8 @@
+2026-11-30 05:46:07 === start ===
+2026-11-30 05:46:08 saved NRI for 408 tracts; fields ['STCOFIPS', 'TRACTFIPS', 'POPULATION', 'CFLD_EALS', 'CFLD_EALR', 'CFLD_RISKS', 'CFLD_RISKR', 'HWAV_EALS', 'HWAV_EALR', 'HWAV_RISKS', 'HWAV_RISKR', 'IFLD_EALS', 'IFLD_EALR', 'IFLD_RISKS', 'IFLD_RISKR', 'WFIR_EALS', 'WFIR_EALR', 'WFIR_RISKS', 'WFIR_RISKR', 'WNTW_EALS', 'WNTW_EALR', 'WNTW_RISKS', 'WNTW_RISKR', 'NRI_VER']
+2026-11-30 05:46:09 saved EJI 408 and SVI 408 Philadelphia tracts
+2026-11-30 05:46:10 saved 61 cooling_sites from 1 layer(s)
+2026-11-30 05:46:10 saved 36 hospitals from 1 layer(s)
+2026-11-30 05:46:10 shell columns: ['Table ID|Line|Indent|Unique ID|Label|Title|Universe|Type']
+2026-11-30 05:46:10 FAIL acs: StopIteration: 
+2026-11-30 05:46:10 === end ===
