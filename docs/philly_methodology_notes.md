@@ -2,6 +2,8 @@
 
 This document details data sourcing decisions, known gaps, and interpretive notes specific to the Philadelphia, PA case study for the Disability Climate Vulnerability Index.
 
+> **v0.2 implementation note (November 2026).** The scored release uses newer or more reliable sources than the planning table below: ACS **2020–2024** (Census summary files, not the API), the **current** FEMA National Risk Index via FEMA's ArcGIS service, CDC/ATSDR EJI 2024 for broadband, renter and insurance measures, the City's live warming/cooling-site layer plus Free Library branches for cooling access, and the City EMS **receiving-hospital list (March 2026)** instead of CMS Provider of Services. The City's older hospital layer still listed closed facilities, and CMS lists multi-campus systems under one license, so neither was reliable on its own. **Urban Heat Island intensity is not yet included.** See the README table "How v0.2 builds each variable".
+
 -----
 
 ## Why Philadelphia?
