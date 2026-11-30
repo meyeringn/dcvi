@@ -267,6 +267,40 @@ def fetch_cms():
     log(f"saved {len(rows)} CMS hospitals in Philadelphia ({sum(1 for r in rows if (r.get('emergency_services') or '').lower() == 'yes')} with emergency services)")
 
 
+HOSPITALS = Path(__file__).resolve().parent.parent / "config" / "receiving_hospitals.csv"
+GEOCODER = "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress"
+ZCTA_REL = "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_tract20_natl.txt"
+
+
+def fetch_hospitals():
+    """Geocode the City EMS receiving-hospital list with the Census geocoder."""
+    out = []
+    for row in csv.DictReader(HOSPITALS.open(encoding="utf-8")):
+        q = urllib.parse.urlencode({"address": row["address"], "benchmark": "Public_AR_Current", "format": "json"})
+        m = get_json(f"{GEOCODER}?{q}").get("result", {}).get("addressMatches", [])
+        pt = [round(m[0]["coordinates"]["x"], 5), round(m[0]["coordinates"]["y"], 5)] if m else None
+        out.append(dict(row, point=pt, matched=m[0]["matchedAddress"] if m else None))
+        if not m:
+            log(f"  no geocode match: {row['address']}")
+    save("receiving-hospitals.json", {"source": "City of Philadelphia EMS, Philadelphia Receiving Hospitals Capabilities List (2026-03-03); geocoded with the U.S. Census Bureau geocoder",
+                                      "retrieved": time.strftime("%Y-%m-%d"), "hospitals": out})
+    log(f"geocoded {sum(1 for h in out if h['point'])} of {len(out)} receiving hospitals")
+
+
+def fetch_zcta():
+    keep = []
+    with open_url(ZCTA_REL) as r:
+        text = io.TextIOWrapper(r, encoding="utf-8-sig")
+        header = text.readline().strip().split("|")
+        gi, zi, ai = header.index("GEOID_TRACT_20"), header.index("GEOID_ZCTA5_20"), header.index("AREALAND_PART")
+        for line in text:
+            p = line.rstrip("\n").split("|")
+            if p[gi].startswith(COUNTY) and p[zi]:
+                keep.append(f"{p[zi]},{p[gi]},{p[ai]}")
+    (RAW / "zcta-tract-philadelphia.csv").write_text("zcta,tract,land_area_part\n" + "\n".join(sorted(keep)) + "\n")
+    log(f"saved {len(keep)} ZCTA-tract pairs")
+
+
 if __name__ == "__main__":
     LOG.write_text("")
     log("=== start ===")
@@ -274,5 +308,7 @@ if __name__ == "__main__":
     step("cdc", fetch_cdc)
     fetch_city()
     step("cms", fetch_cms)
+    step("hospitals", fetch_hospitals)
+    step("zcta", fetch_zcta)
     step("acs", fetch_acs)
     log("=== end ===")

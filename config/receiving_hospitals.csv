@@ -1,0 +1,23 @@
+name,ems_code,address,category,note
+Jefferson Abington,AMH,"1200 Old York Rd, Abington, PA 19001",general,Outside city line
+Albert Einstein Medical Center,AEMC,"5501 Old York Rd, Philadelphia, PA 19141",general,
+Jefferson Frankford,FRNK,"4900 Frankford Ave, Philadelphia, PA 19124",general,
+Jefferson Torresdale,TORR,"10800 Knights Rd, Philadelphia, PA 19114",general,
+Chestnut Hill,CHES,"8835 Germantown Ave, Philadelphia, PA 19118",general,
+Children's Hospital of Philadelphia,CHOP,"3401 Civic Center Blvd, Philadelphia, PA 19104",pediatric,Patients 0-19
+Temple Episcopal,EPIS,"100 E Lehigh Ave, Philadelphia, PA 19125",general,
+Holy Redeemer,HOLR,"1648 Huntingdon Pike, Meadowbrook, PA 19046",general,Outside city line
+Hospital of the University of Pennsylvania,HUP34,"3400 Spruce St, Philadelphia, PA 19104",general,
+Temple Jeanes,JEAN,"7600 Central Ave, Philadelphia, PA 19111",general,
+Lankenau,LANK,"100 E Lancaster Ave, Wynnewood, PA 19096",general,Outside city line
+Mercy Fitzgerald,FITZ,"1500 Lansdowne Ave, Darby, PA 19023",general,Outside city line
+HUP Cedar (54th & Cedar),HUP54,"501 S 54th St, Philadelphia, PA 19143",general,Former Mercy Philadelphia campus
+Jefferson Methodist,METH,"2301 S Broad St, Philadelphia, PA 19148",general,
+Nazareth,NAZ,"2601 Holme Ave, Philadelphia, PA 19152",general,
+Pennsylvania Hospital,PENN,"800 Spruce St, Philadelphia, PA 19107",general,
+Penn Presbyterian,PRES,"51 N 39th St, Philadelphia, PA 19104",general,
+Roxborough,ROX,"5800 Ridge Ave, Philadelphia, PA 19128",general,
+St. Christopher's Hospital for Children,STCR,"160 E Erie Ave, Philadelphia, PA 19134",pediatric,Patients 0-21
+Temple University Hospital,TEMP,"3401 N Broad St, Philadelphia, PA 19140",general,
+Temple Women & Families,TW,"1331 E Wyoming Ave, Philadelphia, PA 19124",women_infants,Maternity hospital
+Thomas Jefferson University Hospital,JEFF,"111 S 11th St, Philadelphia, PA 19107",general,
