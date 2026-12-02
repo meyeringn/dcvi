@@ -20,7 +20,7 @@ The goal: give planners, policymakers, and climate equity advocates a replicable
 
 ## 🔥 The Problem
 
-When Hurricane Katrina struck New Orleans in 2005, people with disabilities died at disproportionate rates. When Texas experienced its 2021 grid failure, Disabled residents who depended on powered medical equipment were among the first to die. When extreme heat events strike cities, Disabled people — particularly those with mobility impairments, chronic illness, or limited access to transportation — face barriers to reaching cooling centers that their non-disabled neighbors do not.
+When Hurricane Katrina struck New Orleans in 2005, Disabled people died at disproportionate rates. When Texas experienced its 2021 grid failure, Disabled residents who depended on powered medical equipment were among the first to die. When extreme heat events strike cities, Disabled people — particularly those with mobility impairments, chronic illness, or limited access to transportation — face barriers to reaching cooling centers that their non-disabled neighbors do not.
 
 Despite this, **most federal and municipal climate adaptation frameworks do not disaggregate vulnerability data by disability status.** CDC/ATSDR’s Social Vulnerability Index (SVI) includes a disability variable, but it is weighted equally among 15 other indicators — not surfaced as a priority dimension.
 

@@ -29,7 +29,7 @@ Similarly, most municipal climate action plans and adaptation strategies do not 
 
 ### The Stakes Are High
 
-The research is unambiguous: Disabled people face elevated climate risk. During Hurricane Katrina, people with disabilities were significantly overrepresented among fatalities. During the 2021 Texas winter storm, Disabled people who depended on powered medical equipment died when the grid failed. During extreme heat events, people with mobility impairments, chronic illness, and limited transportation access face compounded barriers to reaching cooling resources.
+The research is unambiguous: Disabled people face elevated climate risk. During Hurricane Katrina, Disabled people were significantly overrepresented among fatalities. During the 2021 Texas winter storm, Disabled people who depended on powered medical equipment died when the grid failed. During extreme heat events, people with mobility impairments, chronic illness, and limited transportation access face compounded barriers to reaching cooling resources.
 
 These outcomes are predictable. They are also preventable — but only if planners know where to look and what to prioritize.
 
