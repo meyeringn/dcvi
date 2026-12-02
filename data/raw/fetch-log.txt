@@ -1,20 +1,20 @@
-2026-11-30 05:57:49 === start ===
-2026-11-30 05:57:50 saved NRI for 408 tracts; fields ['STCOFIPS', 'TRACTFIPS', 'POPULATION', 'CFLD_EALS', 'CFLD_EALR', 'CFLD_RISKS', 'CFLD_RISKR', 'HWAV_EALS', 'HWAV_EALR', 'HWAV_RISKS', 'HWAV_RISKR', 'IFLD_EALS', 'IFLD_EALR', 'IFLD_RISKS', 'IFLD_RISKR', 'WFIR_EALS', 'WFIR_EALR', 'WFIR_RISKS', 'WFIR_RISKR', 'WNTW_EALS', 'WNTW_EALR', 'WNTW_RISKS', 'WNTW_RISKR', 'NRI_VER']
-2026-11-30 05:57:51 saved EJI 408 and SVI 408 Philadelphia tracts
-2026-11-30 05:57:51 saved 61 cooling_sites from 1 layer(s)
-2026-11-30 05:57:51 saved 36 hospitals from 1 layer(s)
-2026-11-30 05:57:52 saved 54 libraries from 1 layer(s)
-2026-11-30 05:57:52 saved 22 CMS hospitals in Philadelphia (13 with emergency services)
-2026-11-30 05:57:53   no geocode match: 5501 Old York Rd, Philadelphia, PA 19141
-2026-11-30 05:57:54   no geocode match: 10800 Knights Rd, Philadelphia, PA 19114
-2026-11-30 05:58:01 geocoded 20 of 22 receiving hospitals
-2026-11-30 05:58:01 saved 615 ZCTA-tract pairs
-2026-11-30 05:58:01 shell columns: ['Table ID', 'Line', 'Indent', 'Unique ID', 'Label', 'Title', 'Universe', 'Type']
-2026-11-30 05:58:02 b18101: 85382 tracts, 12 numerator cols, 1 denominator cols
-2026-11-30 05:58:04 b18105: 85382 tracts, 10 numerator cols, 10 denominator cols
-2026-11-30 05:58:07 b18106: 85382 tracts, 10 numerator cols, 10 denominator cols
-2026-11-30 05:58:08 b18107: 85382 tracts, 8 numerator cols, 8 denominator cols
-2026-11-30 05:58:09 c18130: 85382 tracts, 3 numerator cols, 3 denominator cols
-2026-11-30 05:58:09 saved ACS for 408 Philadelphia tracts; national quantiles for ['any', 'ambulatory', 'selfcare', 'indliving', 'dispov']
-2026-11-30 05:58:09 === end ===
+2026-12-02 20:52:37 === start ===
+2026-12-02 20:52:38 saved NRI for 408 tracts; fields ['STCOFIPS', 'TRACTFIPS', 'POPULATION', 'CFLD_EALS', 'CFLD_EALR', 'CFLD_RISKS', 'CFLD_RISKR', 'HWAV_EALS', 'HWAV_EALR', 'HWAV_RISKS', 'HWAV_RISKR', 'IFLD_EALS', 'IFLD_EALR', 'IFLD_RISKS', 'IFLD_RISKR', 'WFIR_EALS', 'WFIR_EALR', 'WFIR_RISKS', 'WFIR_RISKR', 'WNTW_EALS', 'WNTW_EALR', 'WNTW_RISKS', 'WNTW_RISKR', 'NRI_VER']
+2026-12-02 20:52:39 saved EJI 408 and SVI 408 Philadelphia tracts
+2026-12-02 20:52:39 saved 61 cooling_sites from 1 layer(s)
+2026-12-02 20:52:40 saved 36 hospitals from 1 layer(s)
+2026-12-02 20:52:40 saved 54 libraries from 1 layer(s)
+2026-12-02 20:52:40 saved 22 CMS hospitals in Philadelphia (13 with emergency services)
+2026-12-02 20:52:41   no geocode match: 5501 Old York Rd, Philadelphia, PA 19141
+2026-12-02 20:52:42   no geocode match: 10800 Knights Rd, Philadelphia, PA 19114
+2026-12-02 20:52:49 geocoded 20 of 22 receiving hospitals
+2026-12-02 20:52:50 saved 615 ZCTA-tract pairs
+2026-12-02 20:52:50 shell columns: ['Table ID', 'Line', 'Indent', 'Unique ID', 'Label', 'Title', 'Universe', 'Type']
+2026-12-02 20:52:51 b18101: 85382 tracts, 12 numerator cols, 1 denominator cols
+2026-12-02 20:52:52 b18105: 85382 tracts, 10 numerator cols, 10 denominator cols
+2026-12-02 20:52:53 b18106: 85382 tracts, 10 numerator cols, 10 denominator cols
+2026-12-02 20:52:54 b18107: 85382 tracts, 8 numerator cols, 8 denominator cols
+2026-12-02 20:52:54 c18130: 85382 tracts, 3 numerator cols, 3 denominator cols
+2026-12-02 20:52:54 saved ACS for 408 Philadelphia tracts; national quantiles for ['any', 'ambulatory', 'selfcare', 'indliving', 'dispov']
+2026-12-02 20:52:54 === end ===
 DCVI: 388 scored tracts, 20 unscored, 49 ZIP codes, 81 cooling sites, 19 adult EDs (0 not located)
