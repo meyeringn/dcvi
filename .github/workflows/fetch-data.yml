@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "dcvi-data-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add data/ docs/findings_philadelphia.md
           git diff --cached --quiet && { echo "No changes"; exit 0; }
           git commit -m "Data fetch results (automated)"
           git pull --rebase --quiet
