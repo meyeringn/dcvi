@@ -18,6 +18,12 @@ The goal: give planners, policymakers, and climate equity advocates a replicable
 
 -----
 
+## 🔍 See it live: What a general climate index misses
+
+**[meyeringn.github.io/dcvi](https://meyeringn.github.io/dcvi/)** compares the DCVI with the [Climate Burden Index](https://meyeringn.github.io/climate-burden-index/), a general climate-vulnerability score built from CDC/ATSDR data, tract by tract. It ranks every Philadelphia tract within the city on both indexes and lists the tracts where they disagree most: top quarter on the DCVI, bottom half on the general index. Those tracts have more Disabled residents and are farther from cooling sites and emergency rooms than the city as a whole. The page recalculates everything from the two published datasets each time it loads, in English and Spanish. Code: `index.html` and `site/`; tests: `node --test site/tests/*.test.js`.
+
+-----
+
 ## 🔥 The Problem
 
 When Hurricane Katrina struck New Orleans in 2005, Disabled people died at disproportionate rates. When Texas experienced its 2021 grid failure, Disabled residents who depended on powered medical equipment were among the first to die. When extreme heat events strike cities, Disabled people — particularly those with mobility impairments, chronic illness, or limited access to transportation — face barriers to reaching cooling centers that their non-disabled neighbors do not.

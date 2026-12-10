@@ -1,0 +1,65 @@
+/* Editorial policy-brief look: paper, ink, one accent. Nothing carried by colour alone.
+   Computed pairings (WCAG): --ink on --paper 15.9:1 · --muted on --paper 7.1:1 · --link on --paper 7.3:1
+   · --ink on --zone 13.5:1 · --accent marks on --paper 6.1:1 and on --zone 5.2:1 · --other marks on --paper 3.1:1.
+   --accent is for marks and rules only, never body text. */
+:root {
+  --paper: #fbfaf6; --ink: #1b1f23; --muted: #50565e; --link: #0b5d63;
+  --accent: #b3264a; --other: #8a9098; --zone: #f6e3e8; --grid: #d9d6cc; --rule: #1b1f23;
+  --serif: 'Source Serif 4', Georgia, serif;
+  --sans: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 var(--sans); }
+.wrap { max-width: 60rem; margin: 0 auto; padding: 0 1.5rem; }
+a { color: var(--link); text-underline-offset: 0.15em; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--ink); color: var(--paper); padding: 0.75rem 1rem; z-index: 5; }
+.skip:focus { top: 1rem; }
+
+.top { border-bottom: 4px solid var(--accent); }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.eyebrow { margin: 0; font-weight: 700; letter-spacing: 0.03em; }
+.lang { font: 700 1rem var(--sans); min-height: 44px; padding: 0.4rem 1rem; background: var(--paper); color: var(--ink); border: 2px solid var(--ink); cursor: pointer; }
+.lang:hover { background: var(--ink); color: var(--paper); }
+
+main { padding-top: 2.5rem; padding-bottom: 3rem; }
+main:focus { outline: none; }
+h1 { font: 700 clamp(2.25rem, 6vw, 3.75rem)/1.05 var(--serif); margin: 0 0 1rem; max-width: 18ch; }
+h2 { font: 700 clamp(1.4rem, 3vw, 1.85rem)/1.2 var(--serif); margin: 0 0 0.75rem; }
+.status { color: var(--muted); margin: 0 0 0.5rem; }
+.lede { font: 600 clamp(1.25rem, 2.6vw, 1.6rem)/1.4 var(--serif); margin: 0 0 1rem; max-width: 42rem; border-left: 6px solid var(--accent); padding-left: 1rem; }
+.why { max-width: 42rem; margin: 0; }
+.sub { color: var(--muted); max-width: 44rem; }
+.block { margin-top: 3rem; }
+
+table { border-collapse: collapse; width: 100%; background: #fff; }
+caption { caption-side: bottom; text-align: start; color: var(--muted); padding-top: 0.5rem; font-size: 0.95rem; }
+th, td { text-align: start; padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--grid); vertical-align: top; }
+thead th { border-bottom: 3px solid var(--rule); }
+.num { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cmp td.these { font-weight: 700; }
+.cmp th.num { white-space: normal; }
+@media (max-width: 30rem) { .cmp th, .cmp td { padding: 0.5rem 0.4rem; } }
+
+.legend { list-style: none; padding: 0; margin: 0 0 0.75rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+.legend li { display: flex; align-items: center; gap: 0.5rem; }
+.key { display: inline-block; border-radius: 50%; flex: none; }
+.key-missed { width: 12px; height: 12px; background: var(--accent); }
+.key-other { width: 9px; height: 9px; background: var(--other); }
+
+.chart { margin: 0; position: relative; }
+.plot svg { display: block; width: 100%; max-width: 36rem; height: auto; touch-action: none; }
+.tip { position: absolute; pointer-events: none; background: #fff; border: 2px solid var(--ink); padding: 0.5rem 0.75rem; font-size: 0.95rem; max-width: 18rem; box-shadow: 0 2px 0 var(--ink); }
+.tip strong { display: block; }
+
+.scroll { overflow-x: auto; }
+.list { min-width: 44rem; }
+.tier { white-space: nowrap; }
+.method p { max-width: 44rem; }
+.links { padding-inline-start: 1.25rem; }
+.links li { margin: 0.4rem 0; }
+.foot { border-top: 2px solid var(--ink); padding-top: 1rem; padding-bottom: 2rem; color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media (forced-colors: active) { .key, circle { forced-color-adjust: none; } }
+@media print { .lang, .skip { display: none; } .scroll { overflow: visible; } }
