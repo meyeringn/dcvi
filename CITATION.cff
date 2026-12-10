@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the DCVI framework, methodology or scores, please cite it as below."
+title: "Disability Climate Vulnerability Index (DCVI)"
+abstract: "An open-source policy framework and data methodology that cross-references disability prevalence with climate hazard exposure and adaptive capacity at the U.S. census tract level, so adaptation resources reach the communities where Disabled residents face compounded risk. Philadelphia, Pennsylvania is the primary case study."
+authors:
+  - family-names: Meyering
+    given-names: Nico
+type: software
+license: MIT
+repository-code: "https://github.com/meyeringn/dcvi"
+keywords:
+  - disability justice
+  - climate adaptation
+  - climate vulnerability
+  - emergency management
+  - census tracts
+  - Philadelphia
