@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://meyeringn.goatcounter.com; connect-src 'self' https://meyeringn.github.io https://meyeringn.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>What a general climate index misses · DCVI Philadelphia</title>
+  <meta name="description" content="Philadelphia census tracts that rank in the city's top quarter for disability climate vulnerability but the bottom half on a general climate-vulnerability index.">
+  <meta property="og:title" content="What a general climate index misses">
+  <meta property="og:description" content="Where disability climate vulnerability and a general climate index disagree, tract by tract, in Philadelphia.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+  <link rel="stylesheet" href="site/styles.css">
+  <script src="site/gc.js"></script>
+  <script data-goatcounter="https://meyeringn.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap row">
+      <p class="eyebrow" data-i="eyebrow">Disability Climate Vulnerability Index · Philadelphia</p>
+      <button type="button" class="lang" id="lang" lang="es" data-i="langSwitch">En español</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="wrap">
+    <h1 data-i="title">What a general climate index misses</h1>
+    <p id="status" class="status" role="status" data-i="loading">Loading both indexes…</p>
+    <p id="lede" class="lede"></p>
+    <p class="why" data-i="why"></p>
+
+    <section aria-labelledby="cmp-h" class="block">
+      <h2 id="cmp-h" data-i="compareHeading">These tracts, compared with the whole city</h2>
+      <table id="cmp" class="cmp"></table>
+    </section>
+
+    <section aria-labelledby="chart-h" class="block">
+      <h2 id="chart-h" data-i="chartHeading">Where every tract ranks within Philadelphia, on both indexes</h2>
+      <p class="sub" data-i="chartIntro"></p>
+      <ul class="legend">
+        <li><span class="key key-missed" aria-hidden="true"></span><span data-i="legendMissed"></span></li>
+        <li><span class="key key-other" aria-hidden="true"></span><span data-i="legendOther"></span></li>
+      </ul>
+      <figure class="chart">
+        <div id="plot" class="plot"></div>
+        <div id="tip" class="tip" hidden></div>
+      </figure>
+      <p id="agree" class="sub"></p>
+    </section>
+
+    <section aria-labelledby="tbl-h" class="block">
+      <h2 id="tbl-h"></h2>
+      <div class="scroll" tabindex="0" role="region" aria-labelledby="tbl-h">
+        <table id="tbl" class="list"></table>
+      </div>
+      <p id="reverse" class="sub"></p>
+    </section>
+
+    <section aria-labelledby="m-h" class="block method">
+      <h2 id="m-h" data-i="methodHeading">How this comparison works</h2>
+      <p data-i="method1"></p>
+      <p data-i="method2"></p>
+      <p id="method3"></p>
+      <ul class="links">
+        <li><a href="data/dcvi-philadelphia.csv" download data-i="downloadDcvi">DCVI scores for every tract (CSV)</a></li>
+        <li><a href="https://meyeringn.github.io/climate-burden-index/data/cbi-philadelphia.json" data-i="downloadCbi">Climate Burden Index scores (JSON)</a></li>
+        <li><a href="https://github.com/meyeringn/dcvi" data-i="linkRepo">DCVI methodology and code</a></li>
+        <li><a href="https://meyeringn.github.io/climate-burden-index/" data-i="linkCbi">Look up a ZIP code in the Climate Burden Index</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap foot"><p data-i="footer"></p></footer>
+
+  <script src="site/i18n.js"></script>
+  <script src="site/core.js"></script>
+  <script src="site/app.js"></script>
+</body>
+</html>

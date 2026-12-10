@@ -12,3 +12,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m unittest discover tests -v
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Comparison page tests (with the live Climate Burden Index data)
+        run: |
+          curl -sfL https://meyeringn.github.io/climate-burden-index/data/cbi-philadelphia.json -o /tmp/cbi.json || echo "Climate Burden Index data unavailable; the real-data test will skip"
+          CBI_JSON=/tmp/cbi.json node --test site/tests/*.test.js
