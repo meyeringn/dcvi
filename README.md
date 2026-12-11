@@ -20,6 +20,8 @@ The goal: give planners, policymakers, and climate equity advocates a replicable
 
 ## 🔍 See it live: What a general climate index misses
 
+[![A scatter chart of every Philadelphia census tract, ranked on a general climate index across and on the Disability Climate Vulnerability Index up. A shaded corner, high on the DCVI and low on the general index, holds a cluster of larger red dots, under the title: What a general climate index misses.](og-image.png)](https://meyeringn.github.io/dcvi/)
+
 **[meyeringn.github.io/dcvi](https://meyeringn.github.io/dcvi/)** compares the DCVI with the [Climate Burden Index](https://meyeringn.github.io/climate-burden-index/), a general climate-vulnerability score built from CDC/ATSDR data, tract by tract. It ranks every Philadelphia tract within the city on both indexes and lists the tracts where they disagree most: top quarter on the DCVI, bottom half on the general index. Those tracts have more Disabled residents and are farther from cooling sites and emergency rooms than the city as a whole. The page recalculates everything from the two published datasets each time it loads, in English and Spanish. Code: `index.html` and `site/`; tests: `node --test site/tests/*.test.js`.
 
 -----
