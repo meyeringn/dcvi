@@ -1,10 +1,11 @@
 # Disability Climate Vulnerability Index (DCVI)
 
+[![Tests](https://github.com/meyeringn/dcvi/actions/workflows/tests.yml/badge.svg)](https://github.com/meyeringn/dcvi/actions/workflows/tests.yml) [![Accessibility check](https://github.com/meyeringn/dcvi/actions/workflows/accessibility.yml/badge.svg)](https://github.com/meyeringn/dcvi/actions/workflows/accessibility.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/meyeringn/dcvi/badge)](https://scorecard.dev/viewer/?uri=github.com/meyeringn/dcvi) [![License](https://img.shields.io/github/license/meyeringn/dcvi)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/meyeringn/dcvi?label=release)](https://github.com/meyeringn/dcvi/releases/latest)
+
 > *Disabled people are among the most climate-vulnerable populations in the United States — yet almost no climate adaptation frameworks treat disability as a primary variable. This project aims to change that.*
 
 [![Status](https://img.shields.io/badge/status-Philadelphia%20scores%20published-green)](https://github.com/meyeringn/dcvi)
 [![Audience](https://img.shields.io/badge/audience-policy%20%26%20government-blue)](https://github.com/meyeringn/dcvi)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 -----
 
