@@ -4,6 +4,7 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+- Bring the Climate Burden Index into this repository as `burden/`, with its lookup page, data, pipeline and tests. Its scores and method are unchanged.
 - Pin every GitHub Action to an exact commit, add an OpenSSF Scorecard check, a standard row of README badges, and this changelog.
 
 ## [v1.0.0] - 2026-12-11

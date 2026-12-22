@@ -1,5 +1,5 @@
 // "What a general climate index misses": pure logic, no DOM or network, tested with node --test.
-// Joins the DCVI (this repo) with the Climate Burden Index (meyeringn/climate-burden-index) by
+// Joins the DCVI (data/) with the Climate Burden Index (burden/data/) by
 // census tract GEOID, ranks both within Philadelphia, and finds where they disagree.
 //
 // Why ranks: the Climate Burden Index scores tracts against the whole country, while the DCVI

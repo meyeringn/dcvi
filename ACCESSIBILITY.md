@@ -1,5 +1,7 @@
 # Accessibility statement: What a general climate index misses
 
+The Climate Burden Index lookup has its own statement: [burden/ACCESSIBILITY.md](burden/ACCESSIBILITY.md).
+
 ## Target
 
 WCAG 2.2 Level AA. Disabled people are the primary audience.

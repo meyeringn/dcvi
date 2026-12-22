@@ -23,7 +23,13 @@ The goal: give planners, policymakers, and climate equity advocates a replicable
 
 [![A scatter chart of every Philadelphia census tract, ranked on a general climate index across and on the Disability Climate Vulnerability Index up. A shaded corner, high on the DCVI and low on the general index, holds a cluster of larger red dots, under the title: What a general climate index misses.](og-image.png)](https://meyeringn.github.io/dcvi/)
 
-**[meyeringn.github.io/dcvi](https://meyeringn.github.io/dcvi/)** compares the DCVI with the [Climate Burden Index](https://meyeringn.github.io/climate-burden-index/), a general climate-vulnerability score built from CDC/ATSDR data, tract by tract. It ranks every Philadelphia tract within the city on both indexes and lists the tracts where they disagree most: top quarter on the DCVI, bottom half on the general index. Those tracts have more Disabled residents and are farther from cooling sites and emergency rooms than the city as a whole. The page recalculates everything from the two published datasets each time it loads, in English and Spanish. Code: `index.html` and `site/`; tests: `node --test site/tests/*.test.js`.
+**[meyeringn.github.io/dcvi](https://meyeringn.github.io/dcvi/)** compares the DCVI with the [Climate Burden Index](https://meyeringn.github.io/dcvi/burden/), a general climate-vulnerability score built from CDC/ATSDR data, tract by tract. It ranks every Philadelphia tract within the city on both indexes and lists the tracts where they disagree most: top quarter on the DCVI, bottom half on the general index. Those tracts have more Disabled residents and are farther from cooling sites and emergency rooms than the city as a whole. The page recalculates everything from the two published datasets each time it loads, in English and Spanish. Code: `index.html` and `site/`; tests: `node --test site/tests/*.test.js`.
+
+### The Climate Burden Index lives here too
+
+**[Look up a ZIP code or tract](https://meyeringn.github.io/dcvi/burden/)** · [Method](burden/methodology.md) · [Data](burden/data/cbi-philadelphia.json) · [About](burden/README.md)
+
+The Climate Burden Index used to have its own repository. It's the general index this page compares the DCVI with, so since December 2026 both live here: the DCVI in `data/` and `scripts/`, the Climate Burden Index in `burden/`. Each keeps its own method, pipeline and tests.
 
 -----
 
@@ -162,6 +168,7 @@ dcvi/
 ├── docs/
 │   ├── findings_philadelphia.md  # Generated results
 │   ├── data_dictionary.md · philly_methodology_notes.md · policy_brief_draft.md
+├── burden/                       # The Climate Burden Index: lookup page, scores, pipeline, tests
 ├── tests/test_dcvi.py
 └── .github/workflows/            # Quarterly data refresh and tests
 ```

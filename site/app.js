@@ -1,9 +1,9 @@
 // DOM wiring for "What a general climate index misses". Logic is in core.js, text in i18n.js.
-// Both datasets come from meyeringn.github.io (this site and the Climate Burden Index site).
+// Both datasets live in this repo: data/ (DCVI) and burden/data/ (Climate Burden Index).
 (function () {
   'use strict';
   const core = window.DCVICompare, T = window.DC_I18N;
-  const CBI_URL = 'https://meyeringn.github.io/climate-burden-index/data/cbi-philadelphia.json';
+  const CBI_URL = 'burden/data/cbi-philadelphia.json';
   const DCVI_URL = 'data/dcvi-philadelphia.csv';
   const NS = 'http://www.w3.org/2000/svg';
   let lang = 'en';
