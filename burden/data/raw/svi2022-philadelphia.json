@@ -1,0 +1,4086 @@
+{
+"source": "https://onemap.cdc.gov/onemapservices/rest/services/SVI/CDC_ATSDR_Social_Vulnerability_Index_2022_USA/MapServer/2",
+"retrieved": "2026-12-11",
+"rows": [
+{
+"FIPS": "42101000101",
+"LOCATION": "Census Tract 1.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1947,
+"RPL_THEMES": 0.0804,
+"EPL_HBURD": 0.3294,
+"EPL_CROWD": 0.3967,
+"EP_DISABL": 9.4,
+"EP_POV150": 3.1
+},
+{
+"FIPS": "42101000102",
+"LOCATION": "Census Tract 1.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2897,
+"RPL_THEMES": 0.1318,
+"EPL_HBURD": 0.1859,
+"EPL_CROWD": 0.5567,
+"EP_DISABL": 5.7,
+"EP_POV150": 6.8
+},
+{
+"FIPS": "42101000200",
+"LOCATION": "Census Tract 2; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3486,
+"RPL_THEMES": 0.7656,
+"EPL_HBURD": 0.5314,
+"EPL_CROWD": 0.7756,
+"EP_DISABL": 7.4,
+"EP_POV150": 20.3
+},
+{
+"FIPS": "42101000300",
+"LOCATION": "Census Tract 3; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3914,
+"RPL_THEMES": 0.3756,
+"EPL_HBURD": 0.3846,
+"EPL_CROWD": 0.4774,
+"EP_DISABL": 8.4,
+"EP_POV150": 8.8
+},
+{
+"FIPS": "42101000401",
+"LOCATION": "Census Tract 4.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2675,
+"RPL_THEMES": 0.548,
+"EPL_HBURD": 0.6614,
+"EPL_CROWD": 0.6321,
+"EP_DISABL": 16.1,
+"EP_POV150": 24.3
+},
+{
+"FIPS": "42101000403",
+"LOCATION": "Census Tract 4.03; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1047,
+"RPL_THEMES": 0.0259,
+"EPL_HBURD": 0.0946,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 10.6,
+"EP_POV150": 7.3
+},
+{
+"FIPS": "42101000404",
+"LOCATION": "Census Tract 4.04; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3130,
+"RPL_THEMES": 0.0959,
+"EPL_HBURD": 0.4169,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 14.7,
+"EP_POV150": 10.0
+},
+{
+"FIPS": "42101000500",
+"LOCATION": "Census Tract 5; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3057,
+"RPL_THEMES": 0.6899,
+"EPL_HBURD": 0.7988,
+"EPL_CROWD": 0.4919,
+"EP_DISABL": 13.5,
+"EP_POV150": 24.7
+},
+{
+"FIPS": "42101000600",
+"LOCATION": "Census Tract 6; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1536,
+"RPL_THEMES": 0.3043,
+"EPL_HBURD": 0.7257,
+"EPL_CROWD": 0.4136,
+"EP_DISABL": 8.4,
+"EP_POV150": 10.6
+},
+{
+"FIPS": "42101000701",
+"LOCATION": "Census Tract 7.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1807,
+"RPL_THEMES": 0.1695,
+"EPL_HBURD": 0.728,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 3.4,
+"EP_POV150": 17.8
+},
+{
+"FIPS": "42101000702",
+"LOCATION": "Census Tract 7.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2248,
+"RPL_THEMES": 0.2651,
+"EPL_HBURD": 0.7363,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 2.2,
+"EP_POV150": 10.9
+},
+{
+"FIPS": "42101000801",
+"LOCATION": "Census Tract 8.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1735,
+"RPL_THEMES": 0.0555,
+"EPL_HBURD": 0.7881,
+"EPL_CROWD": 0.4295,
+"EP_DISABL": 3.9,
+"EP_POV150": 10.9
+},
+{
+"FIPS": "42101000803",
+"LOCATION": "Census Tract 8.03; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2998,
+"RPL_THEMES": 0.389,
+"EPL_HBURD": 0.7917,
+"EPL_CROWD": 0.2983,
+"EP_DISABL": 7.0,
+"EP_POV150": 18.5
+},
+{
+"FIPS": "42101000805",
+"LOCATION": "Census Tract 8.05; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2582,
+"RPL_THEMES": 0.2158,
+"EPL_HBURD": 0.7625,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 11.1,
+"EP_POV150": 6.5
+},
+{
+"FIPS": "42101000806",
+"LOCATION": "Census Tract 8.06; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2253,
+"RPL_THEMES": 0.1383,
+"EPL_HBURD": 0.362,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 8.3,
+"EP_POV150": 15.4
+},
+{
+"FIPS": "42101000901",
+"LOCATION": "Census Tract 9.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2166,
+"RPL_THEMES": 0.6008,
+"EPL_HBURD": 0.9575,
+"EPL_CROWD": 0.738,
+"EP_DISABL": 10.6,
+"EP_POV150": 36.6
+},
+{
+"FIPS": "42101000902",
+"LOCATION": "Census Tract 9.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2736,
+"RPL_THEMES": 0.5451,
+"EPL_HBURD": 0.2413,
+"EPL_CROWD": 0.3188,
+"EP_DISABL": 19.2,
+"EP_POV150": 18.2
+},
+{
+"FIPS": "42101001001",
+"LOCATION": "Census Tract 10.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2717,
+"RPL_THEMES": 0.1466,
+"EPL_HBURD": 0.5652,
+"EPL_CROWD": 0.4295,
+"EP_DISABL": 8.6,
+"EP_POV150": 10.3
+},
+{
+"FIPS": "42101001002",
+"LOCATION": "Census Tract 10.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3583,
+"RPL_THEMES": 0.1571,
+"EPL_HBURD": 0.3922,
+"EPL_CROWD": 0.2792,
+"EP_DISABL": 9.6,
+"EP_POV150": 9.7
+},
+{
+"FIPS": "42101001101",
+"LOCATION": "Census Tract 11.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4598,
+"RPL_THEMES": 0.5405,
+"EPL_HBURD": 0.7625,
+"EPL_CROWD": 0.9634,
+"EP_DISABL": 14.0,
+"EP_POV150": 25.3
+},
+{
+"FIPS": "42101001102",
+"LOCATION": "Census Tract 11.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2722,
+"RPL_THEMES": 0.1895,
+"EPL_HBURD": 0.3217,
+"EPL_CROWD": 0.2983,
+"EP_DISABL": 11.1,
+"EP_POV150": 7.2
+},
+{
+"FIPS": "42101001201",
+"LOCATION": "Census Tract 12.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4323,
+"RPL_THEMES": 0.0818,
+"EPL_HBURD": 0.3733,
+"EPL_CROWD": 0.6505,
+"EP_DISABL": 2.7,
+"EP_POV150": 10.9
+},
+{
+"FIPS": "42101001203",
+"LOCATION": "Census Tract 12.03; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1949,
+"RPL_THEMES": 0.135,
+"EPL_HBURD": 0.5055,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 5.0,
+"EP_POV150": 6.9
+},
+{
+"FIPS": "42101001204",
+"LOCATION": "Census Tract 12.04; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3134,
+"RPL_THEMES": 0.2854,
+"EPL_HBURD": 0.6459,
+"EPL_CROWD": 0.4295,
+"EP_DISABL": 5.8,
+"EP_POV150": 15.3
+},
+{
+"FIPS": "42101001301",
+"LOCATION": "Census Tract 13.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1867,
+"RPL_THEMES": 0.0952,
+"EPL_HBURD": 0.0261,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 12.5,
+"EP_POV150": 13.2
+},
+{
+"FIPS": "42101001302",
+"LOCATION": "Census Tract 13.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4762,
+"RPL_THEMES": 0.0904,
+"EPL_HBURD": 0.3438,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 3.9,
+"EP_POV150": 4.9
+},
+{
+"FIPS": "42101001400",
+"LOCATION": "Census Tract 14; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4001,
+"RPL_THEMES": 0.345,
+"EPL_HBURD": 0.5527,
+"EPL_CROWD": 0.2792,
+"EP_DISABL": 9.2,
+"EP_POV150": 18.4
+},
+{
+"FIPS": "42101001500",
+"LOCATION": "Census Tract 15; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3251,
+"RPL_THEMES": 0.2824,
+"EPL_HBURD": 0.568,
+"EPL_CROWD": 0.6221,
+"EP_DISABL": 6.8,
+"EP_POV150": 10.6
+},
+{
+"FIPS": "42101001600",
+"LOCATION": "Census Tract 16; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2428,
+"RPL_THEMES": 0.0073,
+"EPL_HBURD": 0.2702,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 5.0,
+"EP_POV150": 8.2
+},
+{
+"FIPS": "42101001700",
+"LOCATION": "Census Tract 17; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2978,
+"RPL_THEMES": 0.0704,
+"EPL_HBURD": 0.274,
+"EPL_CROWD": 0.4622,
+"EP_DISABL": 4.1,
+"EP_POV150": 5.7
+},
+{
+"FIPS": "42101001800",
+"LOCATION": "Census Tract 18; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3300,
+"RPL_THEMES": 0.0442,
+"EPL_HBURD": 0.22,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 4.5,
+"EP_POV150": 7.0
+},
+{
+"FIPS": "42101001900",
+"LOCATION": "Census Tract 19; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3643,
+"RPL_THEMES": 0.2194,
+"EPL_HBURD": 0.3106,
+"EPL_CROWD": 0.2792,
+"EP_DISABL": 9.8,
+"EP_POV150": 18.2
+},
+{
+"FIPS": "42101002000",
+"LOCATION": "Census Tract 20; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2028,
+"RPL_THEMES": 0.2197,
+"EPL_HBURD": 0.2995,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 16.4,
+"EP_POV150": 15.2
+},
+{
+"FIPS": "42101002100",
+"LOCATION": "Census Tract 21; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2363,
+"RPL_THEMES": 0.2021,
+"EPL_HBURD": 0.1929,
+"EPL_CROWD": 0.3188,
+"EP_DISABL": 8.3,
+"EP_POV150": 16.7
+},
+{
+"FIPS": "42101002200",
+"LOCATION": "Census Tract 22; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2418,
+"RPL_THEMES": 0.6752,
+"EPL_HBURD": 0.8073,
+"EPL_CROWD": 0.6321,
+"EP_DISABL": 9.8,
+"EP_POV150": 33.0
+},
+{
+"FIPS": "42101002300",
+"LOCATION": "Census Tract 23; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2971,
+"RPL_THEMES": 0.4613,
+"EPL_HBURD": 0.2413,
+"EPL_CROWD": 0.2644,
+"EP_DISABL": 14.5,
+"EP_POV150": 23.1
+},
+{
+"FIPS": "42101002400",
+"LOCATION": "Census Tract 24; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4707,
+"RPL_THEMES": 0.3904,
+"EPL_HBURD": 0.6882,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 12.5,
+"EP_POV150": 20.9
+},
+{
+"FIPS": "42101002500",
+"LOCATION": "Census Tract 25; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4349,
+"RPL_THEMES": 0.7874,
+"EPL_HBURD": 0.4792,
+"EPL_CROWD": 0.6121,
+"EP_DISABL": 17.0,
+"EP_POV150": 30.1
+},
+{
+"FIPS": "42101002701",
+"LOCATION": "Census Tract 27.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3821,
+"RPL_THEMES": 0.4548,
+"EPL_HBURD": 0.4421,
+"EPL_CROWD": 0.3967,
+"EP_DISABL": 11.0,
+"EP_POV150": 18.2
+},
+{
+"FIPS": "42101002702",
+"LOCATION": "Census Tract 27.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4407,
+"RPL_THEMES": 0.3197,
+"EPL_HBURD": 0.406,
+"EPL_CROWD": 0.4136,
+"EP_DISABL": 13.7,
+"EP_POV150": 9.8
+},
+{
+"FIPS": "42101002801",
+"LOCATION": "Census Tract 28.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4234,
+"RPL_THEMES": 0.8173,
+"EPL_HBURD": 0.6564,
+"EPL_CROWD": 0.833,
+"EP_DISABL": 15.5,
+"EP_POV150": 30.5
+},
+{
+"FIPS": "42101002802",
+"LOCATION": "Census Tract 28.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5720,
+"RPL_THEMES": 0.7165,
+"EPL_HBURD": 0.6642,
+"EPL_CROWD": 0.738,
+"EP_DISABL": 15.6,
+"EP_POV150": 26.0
+},
+{
+"FIPS": "42101002900",
+"LOCATION": "Census Tract 29; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3891,
+"RPL_THEMES": 0.21,
+"EPL_HBURD": 0.3141,
+"EPL_CROWD": 0.6505,
+"EP_DISABL": 8.8,
+"EP_POV150": 14.1
+},
+{
+"FIPS": "42101003001",
+"LOCATION": "Census Tract 30.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3431,
+"RPL_THEMES": 0.7548,
+"EPL_HBURD": 0.7066,
+"EPL_CROWD": 0.5056,
+"EP_DISABL": 17.9,
+"EP_POV150": 36.1
+},
+{
+"FIPS": "42101003002",
+"LOCATION": "Census Tract 30.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3171,
+"RPL_THEMES": 0.4317,
+"EPL_HBURD": 0.3846,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 13.8,
+"EP_POV150": 32.9
+},
+{
+"FIPS": "42101003100",
+"LOCATION": "Census Tract 31; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5017,
+"RPL_THEMES": 0.7669,
+"EPL_HBURD": 0.5885,
+"EPL_CROWD": 0.6221,
+"EP_DISABL": 20.5,
+"EP_POV150": 25.5
+},
+{
+"FIPS": "42101003200",
+"LOCATION": "Census Tract 32; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4196,
+"RPL_THEMES": 0.7227,
+"EPL_HBURD": 0.446,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 12.0,
+"EP_POV150": 24.7
+},
+{
+"FIPS": "42101003300",
+"LOCATION": "Census Tract 33; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6286,
+"RPL_THEMES": 0.868,
+"EPL_HBURD": 0.8345,
+"EPL_CROWD": 0.6505,
+"EP_DISABL": 14.2,
+"EP_POV150": 39.4
+},
+{
+"FIPS": "42101003600",
+"LOCATION": "Census Tract 36; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6915,
+"RPL_THEMES": 0.9325,
+"EPL_HBURD": 0.7424,
+"EPL_CROWD": 0.7195,
+"EP_DISABL": 30.8,
+"EP_POV150": 39.1
+},
+{
+"FIPS": "42101003701",
+"LOCATION": "Census Tract 37.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5396,
+"RPL_THEMES": 0.6018,
+"EPL_HBURD": 0.7016,
+"EPL_CROWD": 0.3391,
+"EP_DISABL": 11.9,
+"EP_POV150": 38.0
+},
+{
+"FIPS": "42101003702",
+"LOCATION": "Census Tract 37.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3742,
+"RPL_THEMES": 0.8554,
+"EPL_HBURD": 0.8655,
+"EPL_CROWD": 0.886,
+"EP_DISABL": 9.5,
+"EP_POV150": 26.6
+},
+{
+"FIPS": "42101003800",
+"LOCATION": "Census Tract 38; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3851,
+"RPL_THEMES": 0.3165,
+"EPL_HBURD": 0.1678,
+"EPL_CROWD": 0.2644,
+"EP_DISABL": 10.8,
+"EP_POV150": 11.0
+},
+{
+"FIPS": "42101003901",
+"LOCATION": "Census Tract 39.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5813,
+"RPL_THEMES": 0.5953,
+"EPL_HBURD": 0.6991,
+"EPL_CROWD": 0.2792,
+"EP_DISABL": 13.6,
+"EP_POV150": 19.8
+},
+{
+"FIPS": "42101003902",
+"LOCATION": "Census Tract 39.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5419,
+"RPL_THEMES": 0.2562,
+"EPL_HBURD": 0.5744,
+"EPL_CROWD": 0.3188,
+"EP_DISABL": 12.8,
+"EP_POV150": 18.2
+},
+{
+"FIPS": "42101004001",
+"LOCATION": "Census Tract 40.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4029,
+"RPL_THEMES": 0.6352,
+"EPL_HBURD": 0.859,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 13.2,
+"EP_POV150": 32.5
+},
+{
+"FIPS": "42101004002",
+"LOCATION": "Census Tract 40.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5272,
+"RPL_THEMES": 0.4129,
+"EPL_HBURD": 0.5465,
+"EPL_CROWD": 0.3792,
+"EP_DISABL": 16.6,
+"EP_POV150": 13.1
+},
+{
+"FIPS": "42101004101",
+"LOCATION": "Census Tract 41.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5001,
+"RPL_THEMES": 0.8999,
+"EPL_HBURD": 0.5433,
+"EPL_CROWD": 0.75,
+"EP_DISABL": 11.7,
+"EP_POV150": 27.9
+},
+{
+"FIPS": "42101004103",
+"LOCATION": "Census Tract 41.03; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5000,
+"RPL_THEMES": 0.7996,
+"EPL_HBURD": 0.8601,
+"EPL_CROWD": 0.9605,
+"EP_DISABL": 8.3,
+"EP_POV150": 49.1
+},
+{
+"FIPS": "42101004104",
+"LOCATION": "Census Tract 41.04; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3697,
+"RPL_THEMES": 0.7518,
+"EPL_HBURD": 0.4724,
+"EPL_CROWD": 0.9672,
+"EP_DISABL": 15.6,
+"EP_POV150": 38.1
+},
+{
+"FIPS": "42101004201",
+"LOCATION": "Census Tract 42.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4916,
+"RPL_THEMES": 0.5695,
+"EPL_HBURD": 0.4863,
+"EPL_CROWD": 0.7893,
+"EP_DISABL": 18.0,
+"EP_POV150": 20.5
+},
+{
+"FIPS": "42101004202",
+"LOCATION": "Census Tract 42.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5522,
+"RPL_THEMES": 0.8845,
+"EPL_HBURD": 0.5085,
+"EPL_CROWD": 0.7656,
+"EP_DISABL": 12.6,
+"EP_POV150": 34.1
+},
+{
+"FIPS": "42101005400",
+"LOCATION": "Census Tract 54; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1739,
+"RPL_THEMES": 0.9289,
+"EPL_HBURD": 0.9331,
+"EPL_CROWD": 0.903,
+"EP_DISABL": 13.6,
+"EP_POV150": 30.9
+},
+{
+"FIPS": "42101005500",
+"LOCATION": "Census Tract 55; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5897,
+"RPL_THEMES": 0.7211,
+"EPL_HBURD": 0.8793,
+"EPL_CROWD": 0.6505,
+"EP_DISABL": 10.7,
+"EP_POV150": 31.2
+},
+{
+"FIPS": "42101005600",
+"LOCATION": "Census Tract 56; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1138,
+"RPL_THEMES": 0.5883,
+"EPL_HBURD": 0.938,
+"EPL_CROWD": 0.4136,
+"EP_DISABL": 9.7,
+"EP_POV150": 30.7
+},
+{
+"FIPS": "42101006000",
+"LOCATION": "Census Tract 60; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6440,
+"RPL_THEMES": 0.896,
+"EPL_HBURD": 0.9002,
+"EPL_CROWD": 0.5056,
+"EP_DISABL": 14.1,
+"EP_POV150": 34.9
+},
+{
+"FIPS": "42101006100",
+"LOCATION": "Census Tract 61; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2919,
+"RPL_THEMES": 0.8169,
+"EPL_HBURD": 0.9167,
+"EPL_CROWD": 0.253,
+"EP_DISABL": 18.1,
+"EP_POV150": 32.0
+},
+{
+"FIPS": "42101006200",
+"LOCATION": "Census Tract 62; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4394,
+"RPL_THEMES": 0.9004,
+"EPL_HBURD": 0.9756,
+"EPL_CROWD": 0.8733,
+"EP_DISABL": 16.1,
+"EP_POV150": 31.4
+},
+{
+"FIPS": "42101006300",
+"LOCATION": "Census Tract 63; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4415,
+"RPL_THEMES": 0.9767,
+"EPL_HBURD": 0.8538,
+"EPL_CROWD": 0.6023,
+"EP_DISABL": 13.9,
+"EP_POV150": 48.1
+},
+{
+"FIPS": "42101006400",
+"LOCATION": "Census Tract 64; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4717,
+"RPL_THEMES": 0.9153,
+"EPL_HBURD": 0.9331,
+"EPL_CROWD": 0.7976,
+"EP_DISABL": 17.0,
+"EP_POV150": 53.3
+},
+{
+"FIPS": "42101006500",
+"LOCATION": "Census Tract 65; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4672,
+"RPL_THEMES": 0.7496,
+"EPL_HBURD": 0.8715,
+"EPL_CROWD": 0.5915,
+"EP_DISABL": 16.2,
+"EP_POV150": 34.9
+},
+{
+"FIPS": "42101006600",
+"LOCATION": "Census Tract 66; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3396,
+"RPL_THEMES": 0.9793,
+"EPL_HBURD": 0.9629,
+"EPL_CROWD": 0.8094,
+"EP_DISABL": 13.1,
+"EP_POV150": 58.6
+},
+{
+"FIPS": "42101006700",
+"LOCATION": "Census Tract 67; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7868,
+"RPL_THEMES": 0.943,
+"EPL_HBURD": 0.9309,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 18.8,
+"EP_POV150": 46.4
+},
+{
+"FIPS": "42101007000",
+"LOCATION": "Census Tract 70; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3521,
+"RPL_THEMES": 0.66,
+"EPL_HBURD": 0.6905,
+"EPL_CROWD": 0.2792,
+"EP_DISABL": 22.6,
+"EP_POV150": 36.1
+},
+{
+"FIPS": "42101007101",
+"LOCATION": "Census Tract 71.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2317,
+"RPL_THEMES": 0.8353,
+"EPL_HBURD": 0.9196,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 18.9,
+"EP_POV150": 40.3
+},
+{
+"FIPS": "42101007102",
+"LOCATION": "Census Tract 71.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4584,
+"RPL_THEMES": 0.8503,
+"EPL_HBURD": 0.8615,
+"EPL_CROWD": 0.8017,
+"EP_DISABL": 17.8,
+"EP_POV150": 49.4
+},
+{
+"FIPS": "42101007200",
+"LOCATION": "Census Tract 72; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4525,
+"RPL_THEMES": 0.8758,
+"EPL_HBURD": 0.9099,
+"EPL_CROWD": 0.7553,
+"EP_DISABL": 13.4,
+"EP_POV150": 48.6
+},
+{
+"FIPS": "42101007300",
+"LOCATION": "Census Tract 73; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3295,
+"RPL_THEMES": 0.5118,
+"EPL_HBURD": 0.571,
+"EPL_CROWD": 0.3792,
+"EP_DISABL": 26.7,
+"EP_POV150": 31.3
+},
+{
+"FIPS": "42101007400",
+"LOCATION": "Census Tract 74; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3955,
+"RPL_THEMES": 0.8532,
+"EPL_HBURD": 0.7545,
+"EPL_CROWD": 0.4622,
+"EP_DISABL": 20.1,
+"EP_POV150": 38.0
+},
+{
+"FIPS": "42101007700",
+"LOCATION": "Census Tract 77; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1815,
+"RPL_THEMES": 0.6071,
+"EPL_HBURD": 0.9363,
+"EPL_CROWD": 0.3391,
+"EP_DISABL": 8.1,
+"EP_POV150": 34.7
+},
+{
+"FIPS": "42101007800",
+"LOCATION": "Census Tract 78; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4191,
+"RPL_THEMES": 0.6566,
+"EPL_HBURD": 0.8252,
+"EPL_CROWD": 0.738,
+"EP_DISABL": 9.6,
+"EP_POV150": 34.8
+},
+{
+"FIPS": "42101007900",
+"LOCATION": "Census Tract 79; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3952,
+"RPL_THEMES": 0.0925,
+"EPL_HBURD": 0.6329,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 7.5,
+"EP_POV150": 18.2
+},
+{
+"FIPS": "42101008000",
+"LOCATION": "Census Tract 80; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3867,
+"RPL_THEMES": 0.5426,
+"EPL_HBURD": 0.8526,
+"EPL_CROWD": 0.5056,
+"EP_DISABL": 10.3,
+"EP_POV150": 26.7
+},
+{
+"FIPS": "42101008101",
+"LOCATION": "Census Tract 81.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3119,
+"RPL_THEMES": 0.8172,
+"EPL_HBURD": 0.8678,
+"EPL_CROWD": 0.9249,
+"EP_DISABL": 10.2,
+"EP_POV150": 44.7
+},
+{
+"FIPS": "42101008102",
+"LOCATION": "Census Tract 81.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4902,
+"RPL_THEMES": 0.9421,
+"EPL_HBURD": 0.8882,
+"EPL_CROWD": 0.8483,
+"EP_DISABL": 23.5,
+"EP_POV150": 34.3
+},
+{
+"FIPS": "42101008200",
+"LOCATION": "Census Tract 82; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7503,
+"RPL_THEMES": 0.8281,
+"EPL_HBURD": 0.9873,
+"EPL_CROWD": 0.854,
+"EP_DISABL": 18.4,
+"EP_POV150": 43.3
+},
+{
+"FIPS": "42101008301",
+"LOCATION": "Census Tract 83.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4111,
+"RPL_THEMES": 0.912,
+"EPL_HBURD": 0.8793,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 19.5,
+"EP_POV150": 41.1
+},
+{
+"FIPS": "42101008302",
+"LOCATION": "Census Tract 83.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4844,
+"RPL_THEMES": 0.9197,
+"EPL_HBURD": 0.9511,
+"EPL_CROWD": 0.4622,
+"EP_DISABL": 22.2,
+"EP_POV150": 40.6
+},
+{
+"FIPS": "42101008400",
+"LOCATION": "Census Tract 84; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5403,
+"RPL_THEMES": 0.8815,
+"EPL_HBURD": 0.9033,
+"EPL_CROWD": 0.6221,
+"EP_DISABL": 14.5,
+"EP_POV150": 36.1
+},
+{
+"FIPS": "42101008500",
+"LOCATION": "Census Tract 85; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6515,
+"RPL_THEMES": 0.7407,
+"EPL_HBURD": 0.8781,
+"EPL_CROWD": 0.2983,
+"EP_DISABL": 19.0,
+"EP_POV150": 41.9
+},
+{
+"FIPS": "42101008601",
+"LOCATION": "Census Tract 86.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3376,
+"RPL_THEMES": 0.6534,
+"EPL_HBURD": 0.6716,
+"EPL_CROWD": 0.7608,
+"EP_DISABL": 14.2,
+"EP_POV150": 26.3
+},
+{
+"FIPS": "42101008602",
+"LOCATION": "Census Tract 86.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3168,
+"RPL_THEMES": 0.8353,
+"EPL_HBURD": 0.9847,
+"EPL_CROWD": 0.2792,
+"EP_DISABL": 15.4,
+"EP_POV150": 54.7
+},
+{
+"FIPS": "42101008701",
+"LOCATION": "Census Tract 87.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3374,
+"RPL_THEMES": 0.3147,
+"EPL_HBURD": 0.8937,
+"EPL_CROWD": 0.3391,
+"EP_DISABL": 4.6,
+"EP_POV150": 21.8
+},
+{
+"FIPS": "42101008702",
+"LOCATION": "Census Tract 87.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2836,
+"RPL_THEMES": 0.596,
+"EPL_HBURD": 0.9836,
+"EPL_CROWD": 0.6121,
+"EP_DISABL": 12.2,
+"EP_POV150": 42.3
+},
+{
+"FIPS": "42101008801",
+"LOCATION": "Census Tract 88.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2231,
+"RPL_THEMES": 0.5855,
+"EPL_HBURD": 0.9905,
+"EPL_CROWD": 0.8094,
+"EP_DISABL": 5.5,
+"EP_POV150": 47.9
+},
+{
+"FIPS": "42101008802",
+"LOCATION": "Census Tract 88.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6156,
+"RPL_THEMES": 0.6301,
+"EPL_HBURD": 0.9944,
+"EPL_CROWD": 0.6505,
+"EP_DISABL": 5.8,
+"EP_POV150": 69.7
+},
+{
+"FIPS": "42101009000",
+"LOCATION": "Census Tract 90; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7375,
+"RPL_THEMES": 0.689,
+"EPL_HBURD": 0.9499,
+"EPL_CROWD": 0.7893,
+"EP_DISABL": 12.6,
+"EP_POV150": 62.0
+},
+{
+"FIPS": "42101009100",
+"LOCATION": "Census Tract 91; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2962,
+"RPL_THEMES": 0.8643,
+"EPL_HBURD": 0.941,
+"EPL_CROWD": 0.691,
+"EP_DISABL": 25.8,
+"EP_POV150": 57.2
+},
+{
+"FIPS": "42101009200",
+"LOCATION": "Census Tract 92; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3444,
+"RPL_THEMES": 0.8276,
+"EPL_HBURD": 0.7403,
+"EPL_CROWD": 0.6221,
+"EP_DISABL": 16.2,
+"EP_POV150": 43.3
+},
+{
+"FIPS": "42101009300",
+"LOCATION": "Census Tract 93; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5200,
+"RPL_THEMES": 0.9341,
+"EPL_HBURD": 0.9285,
+"EPL_CROWD": 0.532,
+"EP_DISABL": 18.8,
+"EP_POV150": 47.8
+},
+{
+"FIPS": "42101009400",
+"LOCATION": "Census Tract 94; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3864,
+"RPL_THEMES": 0.933,
+"EPL_HBURD": 0.8285,
+"EPL_CROWD": 0.8755,
+"EP_DISABL": 23.2,
+"EP_POV150": 56.1
+},
+{
+"FIPS": "42101009500",
+"LOCATION": "Census Tract 95; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3755,
+"RPL_THEMES": 0.7268,
+"EPL_HBURD": 0.9665,
+"EPL_CROWD": 0.6023,
+"EP_DISABL": 20.0,
+"EP_POV150": 46.3
+},
+{
+"FIPS": "42101009600",
+"LOCATION": "Census Tract 96; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3528,
+"RPL_THEMES": 0.6452,
+"EPL_HBURD": 0.6642,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 17.8,
+"EP_POV150": 20.9
+},
+{
+"FIPS": "42101009801",
+"LOCATION": "Census Tract 98.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2563,
+"RPL_THEMES": 0.6693,
+"EPL_HBURD": 0.844,
+"EPL_CROWD": 0.4919,
+"EP_DISABL": 15.6,
+"EP_POV150": 19.6
+},
+{
+"FIPS": "42101009802",
+"LOCATION": "Census Tract 98.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5787,
+"RPL_THEMES": 0.4849,
+"EPL_HBURD": 0.3068,
+"EPL_CROWD": 0.4136,
+"EP_DISABL": 12.4,
+"EP_POV150": 26.0
+},
+{
+"FIPS": "42101010000",
+"LOCATION": "Census Tract 100; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5306,
+"RPL_THEMES": 0.8575,
+"EPL_HBURD": 0.8882,
+"EPL_CROWD": 0.3391,
+"EP_DISABL": 12.3,
+"EP_POV150": 31.4
+},
+{
+"FIPS": "42101010100",
+"LOCATION": "Census Tract 101; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6303,
+"RPL_THEMES": 0.7882,
+"EPL_HBURD": 0.8157,
+"EPL_CROWD": 0.6761,
+"EP_DISABL": 14.5,
+"EP_POV150": 21.4
+},
+{
+"FIPS": "42101010200",
+"LOCATION": "Census Tract 102; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3427,
+"RPL_THEMES": 0.8851,
+"EPL_HBURD": 0.8579,
+"EPL_CROWD": 0.2792,
+"EP_DISABL": 19.6,
+"EP_POV150": 39.6
+},
+{
+"FIPS": "42101010300",
+"LOCATION": "Census Tract 103; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2632,
+"RPL_THEMES": 0.7899,
+"EPL_HBURD": 0.9346,
+"EPL_CROWD": 0.785,
+"EP_DISABL": 16.2,
+"EP_POV150": 47.2
+},
+{
+"FIPS": "42101010400",
+"LOCATION": "Census Tract 104; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3551,
+"RPL_THEMES": 0.8851,
+"EPL_HBURD": 0.7625,
+"EPL_CROWD": 0.253,
+"EP_DISABL": 21.7,
+"EP_POV150": 52.1
+},
+{
+"FIPS": "42101010500",
+"LOCATION": "Census Tract 105; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4251,
+"RPL_THEMES": 0.9617,
+"EPL_HBURD": 0.8039,
+"EPL_CROWD": 0.6321,
+"EP_DISABL": 30.1,
+"EP_POV150": 37.9
+},
+{
+"FIPS": "42101010600",
+"LOCATION": "Census Tract 106; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1799,
+"RPL_THEMES": 0.9103,
+"EPL_HBURD": 0.9261,
+"EPL_CROWD": 0.9625,
+"EP_DISABL": 23.6,
+"EP_POV150": 62.6
+},
+{
+"FIPS": "42101010700",
+"LOCATION": "Census Tract 107; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3255,
+"RPL_THEMES": 0.9559,
+"EPL_HBURD": 0.9423,
+"EPL_CROWD": 0.785,
+"EP_DISABL": 17.0,
+"EP_POV150": 63.1
+},
+{
+"FIPS": "42101010800",
+"LOCATION": "Census Tract 108; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4532,
+"RPL_THEMES": 0.8786,
+"EPL_HBURD": 0.8993,
+"EPL_CROWD": 0.6121,
+"EP_DISABL": 13.1,
+"EP_POV150": 68.9
+},
+{
+"FIPS": "42101010900",
+"LOCATION": "Census Tract 109; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2717,
+"RPL_THEMES": 0.8818,
+"EPL_HBURD": 0.981,
+"EPL_CROWD": 0.6683,
+"EP_DISABL": 17.9,
+"EP_POV150": 55.5
+},
+{
+"FIPS": "42101011000",
+"LOCATION": "Census Tract 110; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2729,
+"RPL_THEMES": 0.966,
+"EPL_HBURD": 0.9886,
+"EPL_CROWD": 0.7195,
+"EP_DISABL": 22.8,
+"EP_POV150": 62.1
+},
+{
+"FIPS": "42101011100",
+"LOCATION": "Census Tract 111; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4049,
+"RPL_THEMES": 0.8222,
+"EPL_HBURD": 0.6459,
+"EPL_CROWD": 0.8233,
+"EP_DISABL": 25.1,
+"EP_POV150": 36.2
+},
+{
+"FIPS": "42101011200",
+"LOCATION": "Census Tract 112; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5307,
+"RPL_THEMES": 0.7748,
+"EPL_HBURD": 0.9748,
+"EPL_CROWD": 0.864,
+"EP_DISABL": 16.0,
+"EP_POV150": 47.2
+},
+{
+"FIPS": "42101011300",
+"LOCATION": "Census Tract 113; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3822,
+"RPL_THEMES": 0.7241,
+"EPL_HBURD": 0.908,
+"EPL_CROWD": 0.7553,
+"EP_DISABL": 15.3,
+"EP_POV150": 50.3
+},
+{
+"FIPS": "42101011400",
+"LOCATION": "Census Tract 114; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6843,
+"RPL_THEMES": 0.8401,
+"EPL_HBURD": 0.8004,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 18.1,
+"EP_POV150": 34.0
+},
+{
+"FIPS": "42101011500",
+"LOCATION": "Census Tract 115; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4881,
+"RPL_THEMES": 0.2981,
+"EPL_HBURD": 0.3141,
+"EPL_CROWD": 0.5193,
+"EP_DISABL": 9.0,
+"EP_POV150": 18.7
+},
+{
+"FIPS": "42101011700",
+"LOCATION": "Census Tract 117; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2009,
+"RPL_THEMES": 0.4423,
+"EPL_HBURD": 0.3255,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 15.0,
+"EP_POV150": 32.7
+},
+{
+"FIPS": "42101011800",
+"LOCATION": "Census Tract 118; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5048,
+"RPL_THEMES": 0.7298,
+"EPL_HBURD": 0.8981,
+"EPL_CROWD": 0.6761,
+"EP_DISABL": 16.7,
+"EP_POV150": 40.0
+},
+{
+"FIPS": "42101011900",
+"LOCATION": "Census Tract 119; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5570,
+"RPL_THEMES": 0.8217,
+"EPL_HBURD": 0.7363,
+"EPL_CROWD": 0.6415,
+"EP_DISABL": 19.2,
+"EP_POV150": 25.4
+},
+{
+"FIPS": "42101012000",
+"LOCATION": "Census Tract 120; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1917,
+"RPL_THEMES": 0.8194,
+"EPL_HBURD": 0.7382,
+"EPL_CROWD": 0.785,
+"EP_DISABL": 15.3,
+"EP_POV150": 20.2
+},
+{
+"FIPS": "42101012100",
+"LOCATION": "Census Tract 121; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3052,
+"RPL_THEMES": 0.6962,
+"EPL_HBURD": 0.8803,
+"EPL_CROWD": 0.3967,
+"EP_DISABL": 25.2,
+"EP_POV150": 22.1
+},
+{
+"FIPS": "42101012201",
+"LOCATION": "Census Tract 122.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2954,
+"RPL_THEMES": 0.7958,
+"EPL_HBURD": 0.9855,
+"EPL_CROWD": 0.6121,
+"EP_DISABL": 21.0,
+"EP_POV150": 37.2
+},
+{
+"FIPS": "42101012203",
+"LOCATION": "Census Tract 122.03; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1074,
+"RPL_THEMES": 0.5172,
+"EPL_HBURD": 0.8316,
+"EPL_CROWD": 0.9077,
+"EP_DISABL": 8.2,
+"EP_POV150": 27.4
+},
+{
+"FIPS": "42101012204",
+"LOCATION": "Census Tract 122.04; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3915,
+"RPL_THEMES": 0.8299,
+"EPL_HBURD": 0.8399,
+"EPL_CROWD": 0.4295,
+"EP_DISABL": 21.7,
+"EP_POV150": 24.7
+},
+{
+"FIPS": "42101012501",
+"LOCATION": "Census Tract 125.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2235,
+"RPL_THEMES": 0.5663,
+"EPL_HBURD": 0.8298,
+"EPL_CROWD": 0.8017,
+"EP_DISABL": 9.4,
+"EP_POV150": 18.4
+},
+{
+"FIPS": "42101012502",
+"LOCATION": "Census Tract 125.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3743,
+"RPL_THEMES": 0.361,
+"EPL_HBURD": 0.6384,
+"EPL_CROWD": 0.532,
+"EP_DISABL": 9.3,
+"EP_POV150": 17.5
+},
+{
+"FIPS": "42101013100",
+"LOCATION": "Census Tract 131; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1871,
+"RPL_THEMES": 0.9271,
+"EPL_HBURD": 0.9789,
+"EPL_CROWD": 0.7057,
+"EP_DISABL": 16.0,
+"EP_POV150": 56.0
+},
+{
+"FIPS": "42101013200",
+"LOCATION": "Census Tract 132; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2957,
+"RPL_THEMES": 0.9493,
+"EPL_HBURD": 0.9071,
+"EPL_CROWD": 0.78,
+"EP_DISABL": 21.6,
+"EP_POV150": 40.6
+},
+{
+"FIPS": "42101013300",
+"LOCATION": "Census Tract 133; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3500,
+"RPL_THEMES": 0.3115,
+"EPL_HBURD": 0.4421,
+"EPL_CROWD": 0.691,
+"EP_DISABL": 7.6,
+"EP_POV150": 14.1
+},
+{
+"FIPS": "42101013401",
+"LOCATION": "Census Tract 134.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2974,
+"RPL_THEMES": 0.3327,
+"EPL_HBURD": 0.5343,
+"EPL_CROWD": 0.5915,
+"EP_DISABL": 17.6,
+"EP_POV150": 9.6
+},
+{
+"FIPS": "42101013402",
+"LOCATION": "Census Tract 134.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2929,
+"RPL_THEMES": 0.1534,
+"EPL_HBURD": 0.4759,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 6.9,
+"EP_POV150": 17.7
+},
+{
+"FIPS": "42101013500",
+"LOCATION": "Census Tract 135; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4078,
+"RPL_THEMES": 0.0154,
+"EPL_HBURD": 0.1244,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 4.4,
+"EP_POV150": 5.6
+},
+{
+"FIPS": "42101013601",
+"LOCATION": "Census Tract 136.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2882,
+"RPL_THEMES": 0.1317,
+"EPL_HBURD": 0.3922,
+"EPL_CROWD": 0.3391,
+"EP_DISABL": 6.1,
+"EP_POV150": 9.4
+},
+{
+"FIPS": "42101013602",
+"LOCATION": "Census Tract 136.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3975,
+"RPL_THEMES": 0.0711,
+"EPL_HBURD": 0.274,
+"EPL_CROWD": 0.4919,
+"EP_DISABL": 5.0,
+"EP_POV150": 9.9
+},
+{
+"FIPS": "42101013701",
+"LOCATION": "Census Tract 137.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1753,
+"RPL_THEMES": 0.1324,
+"EPL_HBURD": 0.5055,
+"EPL_CROWD": 0.5447,
+"EP_DISABL": 8.8,
+"EP_POV150": 11.1
+},
+{
+"FIPS": "42101013702",
+"LOCATION": "Census Tract 137.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4189,
+"RPL_THEMES": 0.5241,
+"EPL_HBURD": 0.4759,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 12.2,
+"EP_POV150": 35.7
+},
+{
+"FIPS": "42101013800",
+"LOCATION": "Census Tract 138; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2077,
+"RPL_THEMES": 0.5197,
+"EPL_HBURD": 0.3473,
+"EPL_CROWD": 0.2792,
+"EP_DISABL": 16.0,
+"EP_POV150": 26.5
+},
+{
+"FIPS": "42101013900",
+"LOCATION": "Census Tract 139; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2585,
+"RPL_THEMES": 0.834,
+"EPL_HBURD": 0.8702,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 17.1,
+"EP_POV150": 37.6
+},
+{
+"FIPS": "42101014000",
+"LOCATION": "Census Tract 140; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5753,
+"RPL_THEMES": 0.7239,
+"EPL_HBURD": 0.8157,
+"EPL_CROWD": 0.8798,
+"EP_DISABL": 7.0,
+"EP_POV150": 37.9
+},
+{
+"FIPS": "42101014100",
+"LOCATION": "Census Tract 141; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2982,
+"RPL_THEMES": 0.9757,
+"EPL_HBURD": 0.9825,
+"EPL_CROWD": 0.8947,
+"EP_DISABL": 24.4,
+"EP_POV150": 55.8
+},
+{
+"FIPS": "42101014201",
+"LOCATION": "Census Tract 142.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3295,
+"RPL_THEMES": 0.0164,
+"EPL_HBURD": 0.016,
+"EPL_CROWD": 0.3391,
+"EP_DISABL": 5.9,
+"EP_POV150": 2.9
+},
+{
+"FIPS": "42101014202",
+"LOCATION": "Census Tract 142.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2273,
+"RPL_THEMES": 0.0927,
+"EPL_HBURD": 0.4524,
+"EPL_CROWD": 0.6761,
+"EP_DISABL": 4.6,
+"EP_POV150": 3.6
+},
+{
+"FIPS": "42101014300",
+"LOCATION": "Census Tract 143; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1979,
+"RPL_THEMES": 0.0701,
+"EPL_HBURD": 0.1169,
+"EPL_CROWD": 0.2983,
+"EP_DISABL": 15.7,
+"EP_POV150": 10.8
+},
+{
+"FIPS": "42101014400",
+"LOCATION": "Census Tract 144; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5346,
+"RPL_THEMES": 0.43,
+"EPL_HBURD": 0.1587,
+"EPL_CROWD": 0.6415,
+"EP_DISABL": 6.1,
+"EP_POV150": 16.6
+},
+{
+"FIPS": "42101014500",
+"LOCATION": "Census Tract 145; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2218,
+"RPL_THEMES": 0.9515,
+"EPL_HBURD": 0.9346,
+"EPL_CROWD": 0.3792,
+"EP_DISABL": 24.4,
+"EP_POV150": 35.1
+},
+{
+"FIPS": "42101014600",
+"LOCATION": "Census Tract 146; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4745,
+"RPL_THEMES": 0.9033,
+"EPL_HBURD": 0.9203,
+"EPL_CROWD": 0.7439,
+"EP_DISABL": 13.8,
+"EP_POV150": 41.6
+},
+{
+"FIPS": "42101014700",
+"LOCATION": "Census Tract 147; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3311,
+"RPL_THEMES": 0.753,
+"EPL_HBURD": 0.9992,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 13.1,
+"EP_POV150": 79.4
+},
+{
+"FIPS": "42101014800",
+"LOCATION": "Census Tract 148; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 898,
+"RPL_THEMES": 0.8421,
+"EPL_HBURD": 0.8882,
+"EPL_CROWD": 0.6121,
+"EP_DISABL": 17.7,
+"EP_POV150": 55.6
+},
+{
+"FIPS": "42101014900",
+"LOCATION": "Census Tract 149; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4318,
+"RPL_THEMES": 0.9699,
+"EPL_HBURD": 0.9676,
+"EPL_CROWD": 0.4622,
+"EP_DISABL": 22.8,
+"EP_POV150": 52.8
+},
+{
+"FIPS": "42101015101",
+"LOCATION": "Census Tract 151.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2161,
+"RPL_THEMES": 0.7898,
+"EPL_HBURD": 0.8702,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 8.2,
+"EP_POV150": 41.8
+},
+{
+"FIPS": "42101015102",
+"LOCATION": "Census Tract 151.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4930,
+"RPL_THEMES": 0.9209,
+"EPL_HBURD": 0.8498,
+"EPL_CROWD": 0.6023,
+"EP_DISABL": 21.0,
+"EP_POV150": 43.8
+},
+{
+"FIPS": "42101015200",
+"LOCATION": "Census Tract 152; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5975,
+"RPL_THEMES": 0.9493,
+"EPL_HBURD": 0.8628,
+"EPL_CROWD": 0.8131,
+"EP_DISABL": 20.9,
+"EP_POV150": 50.0
+},
+{
+"FIPS": "42101015300",
+"LOCATION": "Census Tract 153; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5051,
+"RPL_THEMES": 0.9401,
+"EPL_HBURD": 0.9731,
+"EPL_CROWD": 0.869,
+"EP_DISABL": 14.8,
+"EP_POV150": 69.2
+},
+{
+"FIPS": "42101015600",
+"LOCATION": "Census Tract 156; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1664,
+"RPL_THEMES": 0.8432,
+"EPL_HBURD": 0.8993,
+"EPL_CROWD": 0.3391,
+"EP_DISABL": 21.9,
+"EP_POV150": 52.5
+},
+{
+"FIPS": "42101015700",
+"LOCATION": "Census Tract 157; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2493,
+"RPL_THEMES": 0.6031,
+"EPL_HBURD": 0.732,
+"EPL_CROWD": 0.8449,
+"EP_DISABL": 12.3,
+"EP_POV150": 33.1
+},
+{
+"FIPS": "42101015800",
+"LOCATION": "Census Tract 158; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6849,
+"RPL_THEMES": 0.2586,
+"EPL_HBURD": 0.4724,
+"EPL_CROWD": 0.691,
+"EP_DISABL": 7.8,
+"EP_POV150": 10.5
+},
+{
+"FIPS": "42101016001",
+"LOCATION": "Census Tract 160.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2585,
+"RPL_THEMES": 0.0559,
+"EPL_HBURD": 0.3401,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 17.2,
+"EP_POV150": 15.4
+},
+{
+"FIPS": "42101016002",
+"LOCATION": "Census Tract 160.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4404,
+"RPL_THEMES": 0.3671,
+"EPL_HBURD": 0.6359,
+"EPL_CROWD": 0.5801,
+"EP_DISABL": 6.3,
+"EP_POV150": 18.2
+},
+{
+"FIPS": "42101016100",
+"LOCATION": "Census Tract 161; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6125,
+"RPL_THEMES": 0.638,
+"EPL_HBURD": 0.6141,
+"EPL_CROWD": 0.5915,
+"EP_DISABL": 15.2,
+"EP_POV150": 21.9
+},
+{
+"FIPS": "42101016200",
+"LOCATION": "Census Tract 162; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2324,
+"RPL_THEMES": 0.9482,
+"EPL_HBURD": 0.7897,
+"EPL_CROWD": 0.7254,
+"EP_DISABL": 25.8,
+"EP_POV150": 42.6
+},
+{
+"FIPS": "42101016300",
+"LOCATION": "Census Tract 163; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2615,
+"RPL_THEMES": 0.9662,
+"EPL_HBURD": 0.8039,
+"EPL_CROWD": 0.4774,
+"EP_DISABL": 26.3,
+"EP_POV150": 41.5
+},
+{
+"FIPS": "42101016400",
+"LOCATION": "Census Tract 164; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4019,
+"RPL_THEMES": 0.9851,
+"EPL_HBURD": 0.9146,
+"EPL_CROWD": 0.8511,
+"EP_DISABL": 30.6,
+"EP_POV150": 63.4
+},
+{
+"FIPS": "42101016500",
+"LOCATION": "Census Tract 165; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2850,
+"RPL_THEMES": 0.8537,
+"EPL_HBURD": 0.8484,
+"EPL_CROWD": 0.4295,
+"EP_DISABL": 43.6,
+"EP_POV150": 60.7
+},
+{
+"FIPS": "42101016600",
+"LOCATION": "Census Tract 166; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2244,
+"RPL_THEMES": 0.8858,
+"EPL_HBURD": 0.7301,
+"EPL_CROWD": 0.6321,
+"EP_DISABL": 23.9,
+"EP_POV150": 39.6
+},
+{
+"FIPS": "42101016701",
+"LOCATION": "Census Tract 167.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3501,
+"RPL_THEMES": 0.704,
+"EPL_HBURD": 0.6359,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 27.2,
+"EP_POV150": 35.4
+},
+{
+"FIPS": "42101016702",
+"LOCATION": "Census Tract 167.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2575,
+"RPL_THEMES": 0.7901,
+"EPL_HBURD": 0.8981,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 39.7,
+"EP_POV150": 58.8
+},
+{
+"FIPS": "42101016800",
+"LOCATION": "Census Tract 168; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3963,
+"RPL_THEMES": 0.8894,
+"EPL_HBURD": 0.9213,
+"EPL_CROWD": 0.6597,
+"EP_DISABL": 28.5,
+"EP_POV150": 64.5
+},
+{
+"FIPS": "42101016901",
+"LOCATION": "Census Tract 169.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3356,
+"RPL_THEMES": 0.7275,
+"EPL_HBURD": 0.833,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 25.8,
+"EP_POV150": 36.6
+},
+{
+"FIPS": "42101016902",
+"LOCATION": "Census Tract 169.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3925,
+"RPL_THEMES": 0.721,
+"EPL_HBURD": 0.9118,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 25.3,
+"EP_POV150": 55.9
+},
+{
+"FIPS": "42101017000",
+"LOCATION": "Census Tract 170; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3008,
+"RPL_THEMES": 0.5805,
+"EPL_HBURD": 0.5619,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 26.7,
+"EP_POV150": 35.8
+},
+{
+"FIPS": "42101017100",
+"LOCATION": "Census Tract 171; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3234,
+"RPL_THEMES": 0.6209,
+"EPL_HBURD": 0.7713,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 16.2,
+"EP_POV150": 49.8
+},
+{
+"FIPS": "42101017201",
+"LOCATION": "Census Tract 172.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2863,
+"RPL_THEMES": 0.8501,
+"EPL_HBURD": 0.9551,
+"EPL_CROWD": 0.3188,
+"EP_DISABL": 35.9,
+"EP_POV150": 43.9
+},
+{
+"FIPS": "42101017202",
+"LOCATION": "Census Tract 172.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4415,
+"RPL_THEMES": 0.6953,
+"EPL_HBURD": 0.6141,
+"EPL_CROWD": 0.7126,
+"EP_DISABL": 17.4,
+"EP_POV150": 44.3
+},
+{
+"FIPS": "42101017300",
+"LOCATION": "Census Tract 173; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2070,
+"RPL_THEMES": 0.8218,
+"EPL_HBURD": 0.9432,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 39.7,
+"EP_POV150": 61.3
+},
+{
+"FIPS": "42101017400",
+"LOCATION": "Census Tract 174; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2456,
+"RPL_THEMES": 0.9318,
+"EPL_HBURD": 0.833,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 39.8,
+"EP_POV150": 51.1
+},
+{
+"FIPS": "42101017500",
+"LOCATION": "Census Tract 175; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6716,
+"RPL_THEMES": 0.992,
+"EPL_HBURD": 0.8959,
+"EPL_CROWD": 0.836,
+"EP_DISABL": 34.0,
+"EP_POV150": 66.5
+},
+{
+"FIPS": "42101017601",
+"LOCATION": "Census Tract 176.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5031,
+"RPL_THEMES": 0.9996,
+"EPL_HBURD": 0.9071,
+"EPL_CROWD": 0.8821,
+"EP_DISABL": 36.7,
+"EP_POV150": 66.9
+},
+{
+"FIPS": "42101017602",
+"LOCATION": "Census Tract 176.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4074,
+"RPL_THEMES": 0.9786,
+"EPL_HBURD": 0.9739,
+"EPL_CROWD": 0.8131,
+"EP_DISABL": 38.8,
+"EP_POV150": 69.9
+},
+{
+"FIPS": "42101017701",
+"LOCATION": "Census Tract 177.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3175,
+"RPL_THEMES": 0.9036,
+"EPL_HBURD": 0.9146,
+"EPL_CROWD": 0.5193,
+"EP_DISABL": 48.0,
+"EP_POV150": 46.6
+},
+{
+"FIPS": "42101017702",
+"LOCATION": "Census Tract 177.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4726,
+"RPL_THEMES": 0.9339,
+"EPL_HBURD": 0.9446,
+"EPL_CROWD": 0.738,
+"EP_DISABL": 32.3,
+"EP_POV150": 72.2
+},
+{
+"FIPS": "42101017800",
+"LOCATION": "Census Tract 178; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6592,
+"RPL_THEMES": 0.931,
+"EPL_HBURD": 0.9299,
+"EPL_CROWD": 0.8057,
+"EP_DISABL": 38.9,
+"EP_POV150": 65.0
+},
+{
+"FIPS": "42101017900",
+"LOCATION": "Census Tract 179; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6675,
+"RPL_THEMES": 0.819,
+"EPL_HBURD": 0.8024,
+"EPL_CROWD": 0.6985,
+"EP_DISABL": 18.6,
+"EP_POV150": 52.9
+},
+{
+"FIPS": "42101018001",
+"LOCATION": "Census Tract 180.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2251,
+"RPL_THEMES": 0.4622,
+"EPL_HBURD": 0.362,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 14.1,
+"EP_POV150": 31.0
+},
+{
+"FIPS": "42101018002",
+"LOCATION": "Census Tract 180.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5381,
+"RPL_THEMES": 0.4094,
+"EPL_HBURD": 0.4724,
+"EPL_CROWD": 0.5567,
+"EP_DISABL": 17.5,
+"EP_POV150": 19.4
+},
+{
+"FIPS": "42101018300",
+"LOCATION": "Census Tract 183; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3998,
+"RPL_THEMES": 0.2612,
+"EPL_HBURD": 0.4133,
+"EPL_CROWD": 0.5693,
+"EP_DISABL": 21.8,
+"EP_POV150": 15.1
+},
+{
+"FIPS": "42101018400",
+"LOCATION": "Census Tract 184; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2202,
+"RPL_THEMES": 0.5691,
+"EPL_HBURD": 0.5284,
+"EPL_CROWD": 0.4136,
+"EP_DISABL": 16.4,
+"EP_POV150": 26.5
+},
+{
+"FIPS": "42101018801",
+"LOCATION": "Census Tract 188.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3794,
+"RPL_THEMES": 0.9862,
+"EPL_HBURD": 0.9992,
+"EPL_CROWD": 0.9697,
+"EP_DISABL": 32.9,
+"EP_POV150": 91.8
+},
+{
+"FIPS": "42101018802",
+"LOCATION": "Census Tract 188.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4262,
+"RPL_THEMES": 0.9128,
+"EPL_HBURD": 0.9857,
+"EPL_CROWD": 0.8733,
+"EP_DISABL": 14.4,
+"EP_POV150": 55.1
+},
+{
+"FIPS": "42101019000",
+"LOCATION": "Census Tract 190; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7729,
+"RPL_THEMES": 0.9344,
+"EPL_HBURD": 0.9013,
+"EPL_CROWD": 0.253,
+"EP_DISABL": 21.2,
+"EP_POV150": 56.5
+},
+{
+"FIPS": "42101019100",
+"LOCATION": "Census Tract 191; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 8628,
+"RPL_THEMES": 0.9007,
+"EPL_HBURD": 0.654,
+"EPL_CROWD": 0.7756,
+"EP_DISABL": 23.7,
+"EP_POV150": 32.1
+},
+{
+"FIPS": "42101019200",
+"LOCATION": "Census Tract 192; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 8914,
+"RPL_THEMES": 0.9053,
+"EPL_HBURD": 0.9668,
+"EPL_CROWD": 0.9015,
+"EP_DISABL": 22.2,
+"EP_POV150": 73.0
+},
+{
+"FIPS": "42101019501",
+"LOCATION": "Census Tract 195.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4615,
+"RPL_THEMES": 0.9844,
+"EPL_HBURD": 0.9479,
+"EPL_CROWD": 0.6221,
+"EP_DISABL": 32.8,
+"EP_POV150": 66.4
+},
+{
+"FIPS": "42101019502",
+"LOCATION": "Census Tract 195.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3901,
+"RPL_THEMES": 0.8857,
+"EPL_HBURD": 0.9563,
+"EPL_CROWD": 0.5193,
+"EP_DISABL": 32.9,
+"EP_POV150": 75.0
+},
+{
+"FIPS": "42101019700",
+"LOCATION": "Census Tract 197; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6746,
+"RPL_THEMES": 0.9353,
+"EPL_HBURD": 0.9484,
+"EPL_CROWD": 0.842,
+"EP_DISABL": 36.5,
+"EP_POV150": 73.7
+},
+{
+"FIPS": "42101019800",
+"LOCATION": "Census Tract 198; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6456,
+"RPL_THEMES": 0.9511,
+"EPL_HBURD": 0.6564,
+"EPL_CROWD": 0.8394,
+"EP_DISABL": 31.8,
+"EP_POV150": 40.6
+},
+{
+"FIPS": "42101019900",
+"LOCATION": "Census Tract 199; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5166,
+"RPL_THEMES": 0.9868,
+"EPL_HBURD": 0.8426,
+"EPL_CROWD": 0.83,
+"EP_DISABL": 39.7,
+"EP_POV150": 61.8
+},
+{
+"FIPS": "42101020000",
+"LOCATION": "Census Tract 200; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1146,
+"RPL_THEMES": 0.9648,
+"EPL_HBURD": 0.9968,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 36.6,
+"EP_POV150": 67.9
+},
+{
+"FIPS": "42101020101",
+"LOCATION": "Census Tract 201.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3196,
+"RPL_THEMES": 0.9875,
+"EPL_HBURD": 0.9939,
+"EPL_CROWD": 0.4919,
+"EP_DISABL": 23.1,
+"EP_POV150": 50.4
+},
+{
+"FIPS": "42101020102",
+"LOCATION": "Census Tract 201.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3543,
+"RPL_THEMES": 0.8133,
+"EPL_HBURD": 0.8373,
+"EPL_CROWD": 0.7057,
+"EP_DISABL": 28.0,
+"EP_POV150": 44.4
+},
+{
+"FIPS": "42101020200",
+"LOCATION": "Census Tract 202; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4252,
+"RPL_THEMES": 0.8726,
+"EPL_HBURD": 0.9285,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 30.2,
+"EP_POV150": 19.5
+},
+{
+"FIPS": "42101020300",
+"LOCATION": "Census Tract 203; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2564,
+"RPL_THEMES": 0.9673,
+"EPL_HBURD": 0.7172,
+"EPL_CROWD": 0.5801,
+"EP_DISABL": 27.2,
+"EP_POV150": 33.5
+},
+{
+"FIPS": "42101020400",
+"LOCATION": "Census Tract 204; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3981,
+"RPL_THEMES": 0.7922,
+"EPL_HBURD": 0.9467,
+"EPL_CROWD": 0.5693,
+"EP_DISABL": 28.3,
+"EP_POV150": 54.2
+},
+{
+"FIPS": "42101020500",
+"LOCATION": "Census Tract 205; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3143,
+"RPL_THEMES": 0.8319,
+"EPL_HBURD": 0.6114,
+"EPL_CROWD": 0.5056,
+"EP_DISABL": 24.6,
+"EP_POV150": 38.4
+},
+{
+"FIPS": "42101020600",
+"LOCATION": "Census Tract 206; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2009,
+"RPL_THEMES": 0.5837,
+"EPL_HBURD": 0.8316,
+"EPL_CROWD": 0.7893,
+"EP_DISABL": 11.8,
+"EP_POV150": 19.5
+},
+{
+"FIPS": "42101020701",
+"LOCATION": "Census Tract 207.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4309,
+"RPL_THEMES": 0.0774,
+"EPL_HBURD": 0.0412,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 8.2,
+"EP_POV150": 17.4
+},
+{
+"FIPS": "42101020702",
+"LOCATION": "Census Tract 207.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2095,
+"RPL_THEMES": 0.2577,
+"EPL_HBURD": 0.3922,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 10.8,
+"EP_POV150": 12.0
+},
+{
+"FIPS": "42101020800",
+"LOCATION": "Census Tract 208; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2528,
+"RPL_THEMES": 0.6238,
+"EPL_HBURD": 0.7363,
+"EPL_CROWD": 0.3792,
+"EP_DISABL": 15.7,
+"EP_POV150": 17.6
+},
+{
+"FIPS": "42101020900",
+"LOCATION": "Census Tract 209; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3366,
+"RPL_THEMES": 0.142,
+"EPL_HBURD": 0.2995,
+"EPL_CROWD": 0.3188,
+"EP_DISABL": 10.2,
+"EP_POV150": 13.4
+},
+{
+"FIPS": "42101021000",
+"LOCATION": "Census Tract 210; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5214,
+"RPL_THEMES": 0.106,
+"EPL_HBURD": 0.5149,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 12.1,
+"EP_POV150": 15.6
+},
+{
+"FIPS": "42101021100",
+"LOCATION": "Census Tract 211; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2581,
+"RPL_THEMES": 0.1608,
+"EPL_HBURD": 0.4524,
+"EPL_CROWD": 0.4461,
+"EP_DISABL": 4.9,
+"EP_POV150": 7.9
+},
+{
+"FIPS": "42101021200",
+"LOCATION": "Census Tract 212; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2967,
+"RPL_THEMES": 0.3207,
+"EPL_HBURD": 0.3438,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 13.1,
+"EP_POV150": 11.1
+},
+{
+"FIPS": "42101021300",
+"LOCATION": "Census Tract 213; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3243,
+"RPL_THEMES": 0.159,
+"EPL_HBURD": 0.4792,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 14.6,
+"EP_POV150": 14.0
+},
+{
+"FIPS": "42101021400",
+"LOCATION": "Census Tract 214; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3520,
+"RPL_THEMES": 0.149,
+"EPL_HBURD": 0.6486,
+"EPL_CROWD": 0.5056,
+"EP_DISABL": 13.8,
+"EP_POV150": 11.7
+},
+{
+"FIPS": "42101021500",
+"LOCATION": "Census Tract 215; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3995,
+"RPL_THEMES": 0.2154,
+"EPL_HBURD": 0.1095,
+"EPL_CROWD": 0.5447,
+"EP_DISABL": 5.9,
+"EP_POV150": 9.4
+},
+{
+"FIPS": "42101021600",
+"LOCATION": "Census Tract 216; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2256,
+"RPL_THEMES": 0.3404,
+"EPL_HBURD": 0.5588,
+"EPL_CROWD": 0.4919,
+"EP_DISABL": 17.9,
+"EP_POV150": 11.8
+},
+{
+"FIPS": "42101021700",
+"LOCATION": "Census Tract 217; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5781,
+"RPL_THEMES": 0.2613,
+"EPL_HBURD": 0.1768,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 15.9,
+"EP_POV150": 11.9
+},
+{
+"FIPS": "42101021800",
+"LOCATION": "Census Tract 218; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4997,
+"RPL_THEMES": 0.5941,
+"EPL_HBURD": 0.8125,
+"EPL_CROWD": 0.6321,
+"EP_DISABL": 16.7,
+"EP_POV150": 21.5
+},
+{
+"FIPS": "42101021900",
+"LOCATION": "Census Tract 219; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1480,
+"RPL_THEMES": 0.3181,
+"EPL_HBURD": 0.6432,
+"EPL_CROWD": 0.2644,
+"EP_DISABL": 9.8,
+"EP_POV150": 18.2
+},
+{
+"FIPS": "42101022000",
+"LOCATION": "Census Tract 220; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1477,
+"RPL_THEMES": 0.4015,
+"EPL_HBURD": 0.4492,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 24.7,
+"EP_POV150": 4.8
+},
+{
+"FIPS": "42101023100",
+"LOCATION": "Census Tract 231; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1573,
+"RPL_THEMES": 0.0213,
+"EPL_HBURD": 0.0633,
+"EPL_CROWD": 0.4136,
+"EP_DISABL": 8.1,
+"EP_POV150": 5.3
+},
+{
+"FIPS": "42101023500",
+"LOCATION": "Census Tract 235; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1288,
+"RPL_THEMES": 0.1359,
+"EPL_HBURD": 0.2063,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 8.1,
+"EP_POV150": 5.9
+},
+{
+"FIPS": "42101023600",
+"LOCATION": "Census Tract 236; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2513,
+"RPL_THEMES": 0.2703,
+"EPL_HBURD": 0.6669,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 6.5,
+"EP_POV150": 8.0
+},
+{
+"FIPS": "42101023700",
+"LOCATION": "Census Tract 237; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4874,
+"RPL_THEMES": 0.6191,
+"EPL_HBURD": 0.4385,
+"EPL_CROWD": 0.3188,
+"EP_DISABL": 9.8,
+"EP_POV150": 22.8
+},
+{
+"FIPS": "42101023800",
+"LOCATION": "Census Tract 238; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5396,
+"RPL_THEMES": 0.8685,
+"EPL_HBURD": 0.9213,
+"EPL_CROWD": 0.75,
+"EP_DISABL": 17.1,
+"EP_POV150": 21.9
+},
+{
+"FIPS": "42101023900",
+"LOCATION": "Census Tract 239; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1988,
+"RPL_THEMES": 0.7582,
+"EPL_HBURD": 0.9276,
+"EPL_CROWD": 0.7321,
+"EP_DISABL": 25.9,
+"EP_POV150": 39.2
+},
+{
+"FIPS": "42101024000",
+"LOCATION": "Census Tract 240; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4009,
+"RPL_THEMES": 0.8134,
+"EPL_HBURD": 0.6694,
+"EPL_CROWD": 0.4136,
+"EP_DISABL": 13.4,
+"EP_POV150": 26.3
+},
+{
+"FIPS": "42101024100",
+"LOCATION": "Census Tract 241; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1401,
+"RPL_THEMES": 0.8692,
+"EPL_HBURD": 0.9763,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 42.8,
+"EP_POV150": 50.5
+},
+{
+"FIPS": "42101024200",
+"LOCATION": "Census Tract 242; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4595,
+"RPL_THEMES": 0.9347,
+"EPL_HBURD": 0.7917,
+"EPL_CROWD": 0.738,
+"EP_DISABL": 21.9,
+"EP_POV150": 45.7
+},
+{
+"FIPS": "42101024300",
+"LOCATION": "Census Tract 243; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4204,
+"RPL_THEMES": 0.6226,
+"EPL_HBURD": 0.8826,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 21.5,
+"EP_POV150": 30.8
+},
+{
+"FIPS": "42101024400",
+"LOCATION": "Census Tract 244; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3210,
+"RPL_THEMES": 0.5629,
+"EPL_HBURD": 0.7108,
+"EPL_CROWD": 0.6221,
+"EP_DISABL": 14.6,
+"EP_POV150": 33.7
+},
+{
+"FIPS": "42101024500",
+"LOCATION": "Census Tract 245; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4904,
+"RPL_THEMES": 0.9544,
+"EPL_HBURD": 0.9299,
+"EPL_CROWD": 0.6597,
+"EP_DISABL": 28.5,
+"EP_POV150": 59.2
+},
+{
+"FIPS": "42101024600",
+"LOCATION": "Census Tract 246; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2552,
+"RPL_THEMES": 0.8755,
+"EPL_HBURD": 0.431,
+"EPL_CROWD": 0.8057,
+"EP_DISABL": 20.7,
+"EP_POV150": 45.7
+},
+{
+"FIPS": "42101024700",
+"LOCATION": "Census Tract 247; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4291,
+"RPL_THEMES": 0.8867,
+"EPL_HBURD": 0.9253,
+"EPL_CROWD": 0.4774,
+"EP_DISABL": 22.0,
+"EP_POV150": 35.3
+},
+{
+"FIPS": "42101024800",
+"LOCATION": "Census Tract 248; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2250,
+"RPL_THEMES": 0.5111,
+"EPL_HBURD": 0.9358,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 13.1,
+"EP_POV150": 45.3
+},
+{
+"FIPS": "42101024900",
+"LOCATION": "Census Tract 249; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2614,
+"RPL_THEMES": 0.9629,
+"EPL_HBURD": 0.9771,
+"EPL_CROWD": 0.3967,
+"EP_DISABL": 29.5,
+"EP_POV150": 60.5
+},
+{
+"FIPS": "42101025200",
+"LOCATION": "Census Tract 252; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 8034,
+"RPL_THEMES": 0.9088,
+"EPL_HBURD": 0.9589,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 23.7,
+"EP_POV150": 52.9
+},
+{
+"FIPS": "42101025300",
+"LOCATION": "Census Tract 253; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4771,
+"RPL_THEMES": 0.6896,
+"EPL_HBURD": 0.6991,
+"EPL_CROWD": 0.6985,
+"EP_DISABL": 11.4,
+"EP_POV150": 31.3
+},
+{
+"FIPS": "42101025400",
+"LOCATION": "Census Tract 254; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3784,
+"RPL_THEMES": 0.7209,
+"EPL_HBURD": 0.622,
+"EPL_CROWD": 0.3188,
+"EP_DISABL": 17.2,
+"EP_POV150": 21.0
+},
+{
+"FIPS": "42101025500",
+"LOCATION": "Census Tract 255; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2808,
+"RPL_THEMES": 0.6087,
+"EPL_HBURD": 0.5859,
+"EPL_CROWD": 0.3967,
+"EP_DISABL": 24.3,
+"EP_POV150": 8.9
+},
+{
+"FIPS": "42101025600",
+"LOCATION": "Census Tract 256; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2814,
+"RPL_THEMES": 0.2508,
+"EPL_HBURD": 0.4275,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 8.7,
+"EP_POV150": 5.1
+},
+{
+"FIPS": "42101025700",
+"LOCATION": "Census Tract 257; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3737,
+"RPL_THEMES": 0.6017,
+"EPL_HBURD": 0.9346,
+"EPL_CROWD": 0.4919,
+"EP_DISABL": 12.8,
+"EP_POV150": 14.0
+},
+{
+"FIPS": "42101025800",
+"LOCATION": "Census Tract 258; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1845,
+"RPL_THEMES": 0.6324,
+"EPL_HBURD": 0.4623,
+"EPL_CROWD": 0.3391,
+"EP_DISABL": 25.7,
+"EP_POV150": 24.8
+},
+{
+"FIPS": "42101025900",
+"LOCATION": "Census Tract 259; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4311,
+"RPL_THEMES": 0.6992,
+"EPL_HBURD": 0.8826,
+"EPL_CROWD": 0.3604,
+"EP_DISABL": 19.9,
+"EP_POV150": 18.5
+},
+{
+"FIPS": "42101026000",
+"LOCATION": "Census Tract 260; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3058,
+"RPL_THEMES": 0.5728,
+"EPL_HBURD": 0.7821,
+"EPL_CROWD": 0.6505,
+"EP_DISABL": 9.0,
+"EP_POV150": 16.4
+},
+{
+"FIPS": "42101026100",
+"LOCATION": "Census Tract 261; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2886,
+"RPL_THEMES": 0.5108,
+"EPL_HBURD": 0.941,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 10.8,
+"EP_POV150": 7.3
+},
+{
+"FIPS": "42101026200",
+"LOCATION": "Census Tract 262; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4013,
+"RPL_THEMES": 0.6768,
+"EPL_HBURD": 0.5619,
+"EPL_CROWD": 0.532,
+"EP_DISABL": 10.5,
+"EP_POV150": 25.7
+},
+{
+"FIPS": "42101026301",
+"LOCATION": "Census Tract 263.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4007,
+"RPL_THEMES": 0.5209,
+"EPL_HBURD": 0.7568,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 16.6,
+"EP_POV150": 18.3
+},
+{
+"FIPS": "42101026302",
+"LOCATION": "Census Tract 263.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4550,
+"RPL_THEMES": 0.4159,
+"EPL_HBURD": 0.4792,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 21.1,
+"EP_POV150": 15.0
+},
+{
+"FIPS": "42101026400",
+"LOCATION": "Census Tract 264; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5674,
+"RPL_THEMES": 0.7335,
+"EPL_HBURD": 0.6359,
+"EPL_CROWD": 0.4919,
+"EP_DISABL": 19.3,
+"EP_POV150": 18.3
+},
+{
+"FIPS": "42101026500",
+"LOCATION": "Census Tract 265; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5370,
+"RPL_THEMES": 0.8566,
+"EPL_HBURD": 0.8895,
+"EPL_CROWD": 0.532,
+"EP_DISABL": 8.3,
+"EP_POV150": 33.0
+},
+{
+"FIPS": "42101026600",
+"LOCATION": "Census Tract 266; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7060,
+"RPL_THEMES": 0.674,
+"EPL_HBURD": 0.9309,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 11.1,
+"EP_POV150": 42.0
+},
+{
+"FIPS": "42101026700",
+"LOCATION": "Census Tract 267; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7518,
+"RPL_THEMES": 0.8488,
+"EPL_HBURD": 0.6694,
+"EPL_CROWD": 0.5693,
+"EP_DISABL": 20.6,
+"EP_POV150": 35.0
+},
+{
+"FIPS": "42101026800",
+"LOCATION": "Census Tract 268; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4308,
+"RPL_THEMES": 0.8698,
+"EPL_HBURD": 0.7768,
+"EPL_CROWD": 0.4622,
+"EP_DISABL": 24.1,
+"EP_POV150": 34.4
+},
+{
+"FIPS": "42101026900",
+"LOCATION": "Census Tract 269; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2431,
+"RPL_THEMES": 0.6635,
+"EPL_HBURD": 0.7841,
+"EPL_CROWD": 0.6838,
+"EP_DISABL": 11.4,
+"EP_POV150": 20.7
+},
+{
+"FIPS": "42101027000",
+"LOCATION": "Census Tract 270; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2688,
+"RPL_THEMES": 0.7212,
+"EPL_HBURD": 0.6055,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 14.3,
+"EP_POV150": 10.9
+},
+{
+"FIPS": "42101027100",
+"LOCATION": "Census Tract 271; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2609,
+"RPL_THEMES": 0.8203,
+"EPL_HBURD": 0.6991,
+"EPL_CROWD": 0.3792,
+"EP_DISABL": 23.1,
+"EP_POV150": 15.0
+},
+{
+"FIPS": "42101027200",
+"LOCATION": "Census Tract 272; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4782,
+"RPL_THEMES": 0.8023,
+"EPL_HBURD": 0.7988,
+"EPL_CROWD": 0.3604,
+"EP_DISABL": 12.3,
+"EP_POV150": 30.4
+},
+{
+"FIPS": "42101027300",
+"LOCATION": "Census Tract 273; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5601,
+"RPL_THEMES": 0.8759,
+"EPL_HBURD": 0.9629,
+"EPL_CROWD": 0.6985,
+"EP_DISABL": 19.0,
+"EP_POV150": 37.2
+},
+{
+"FIPS": "42101027401",
+"LOCATION": "Census Tract 274.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3223,
+"RPL_THEMES": 0.9502,
+"EPL_HBURD": 0.5774,
+"EPL_CROWD": 0.9441,
+"EP_DISABL": 23.0,
+"EP_POV150": 47.8
+},
+{
+"FIPS": "42101027402",
+"LOCATION": "Census Tract 274.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7055,
+"RPL_THEMES": 0.88,
+"EPL_HBURD": 0.3696,
+"EPL_CROWD": 0.8483,
+"EP_DISABL": 17.7,
+"EP_POV150": 37.4
+},
+{
+"FIPS": "42101027500",
+"LOCATION": "Census Tract 275; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4667,
+"RPL_THEMES": 0.8069,
+"EPL_HBURD": 0.6166,
+"EPL_CROWD": 0.7439,
+"EP_DISABL": 21.7,
+"EP_POV150": 29.3
+},
+{
+"FIPS": "42101027600",
+"LOCATION": "Census Tract 276; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4066,
+"RPL_THEMES": 0.8114,
+"EPL_HBURD": 0.8655,
+"EPL_CROWD": 0.8165,
+"EP_DISABL": 11.5,
+"EP_POV150": 35.4
+},
+{
+"FIPS": "42101027700",
+"LOCATION": "Census Tract 277; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5197,
+"RPL_THEMES": 0.8832,
+"EPL_HBURD": 0.96,
+"EPL_CROWD": 0.2644,
+"EP_DISABL": 19.8,
+"EP_POV150": 41.3
+},
+{
+"FIPS": "42101027800",
+"LOCATION": "Census Tract 278; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5082,
+"RPL_THEMES": 0.9128,
+"EPL_HBURD": 0.8373,
+"EPL_CROWD": 0.5693,
+"EP_DISABL": 16.7,
+"EP_POV150": 37.2
+},
+{
+"FIPS": "42101027901",
+"LOCATION": "Census Tract 279.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3256,
+"RPL_THEMES": 0.7479,
+"EPL_HBURD": 0.9403,
+"EPL_CROWD": 0.253,
+"EP_DISABL": 16.9,
+"EP_POV150": 45.5
+},
+{
+"FIPS": "42101027902",
+"LOCATION": "Census Tract 279.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4912,
+"RPL_THEMES": 0.764,
+"EPL_HBURD": 0.9472,
+"EPL_CROWD": 0.3792,
+"EP_DISABL": 11.0,
+"EP_POV150": 61.4
+},
+{
+"FIPS": "42101028000",
+"LOCATION": "Census Tract 280; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4212,
+"RPL_THEMES": 0.9391,
+"EPL_HBURD": 0.9071,
+"EPL_CROWD": 0.6683,
+"EP_DISABL": 21.0,
+"EP_POV150": 42.5
+},
+{
+"FIPS": "42101028100",
+"LOCATION": "Census Tract 281; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3976,
+"RPL_THEMES": 0.7496,
+"EPL_HBURD": 0.809,
+"EPL_CROWD": 0.5693,
+"EP_DISABL": 16.3,
+"EP_POV150": 36.2
+},
+{
+"FIPS": "42101028200",
+"LOCATION": "Census Tract 282; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4893,
+"RPL_THEMES": 0.9573,
+"EPL_HBURD": 0.9804,
+"EPL_CROWD": 0.4622,
+"EP_DISABL": 32.9,
+"EP_POV150": 55.0
+},
+{
+"FIPS": "42101028300",
+"LOCATION": "Census Tract 283; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6545,
+"RPL_THEMES": 0.9398,
+"EPL_HBURD": 0.9715,
+"EPL_CROWD": 0.4774,
+"EP_DISABL": 26.7,
+"EP_POV150": 56.0
+},
+{
+"FIPS": "42101028400",
+"LOCATION": "Census Tract 284; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3633,
+"RPL_THEMES": 0.8703,
+"EPL_HBURD": 0.8861,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 20.8,
+"EP_POV150": 70.6
+},
+{
+"FIPS": "42101028500",
+"LOCATION": "Census Tract 285; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2625,
+"RPL_THEMES": 0.9156,
+"EPL_HBURD": 0.5343,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 36.9,
+"EP_POV150": 65.4
+},
+{
+"FIPS": "42101028600",
+"LOCATION": "Census Tract 286; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6980,
+"RPL_THEMES": 0.9179,
+"EPL_HBURD": 0.7526,
+"EPL_CROWD": 0.9249,
+"EP_DISABL": 19.7,
+"EP_POV150": 39.2
+},
+{
+"FIPS": "42101028700",
+"LOCATION": "Census Tract 287; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2775,
+"RPL_THEMES": 0.9327,
+"EPL_HBURD": 0.9707,
+"EPL_CROWD": 0.8999,
+"EP_DISABL": 19.9,
+"EP_POV150": 74.7
+},
+{
+"FIPS": "42101028800",
+"LOCATION": "Census Tract 288; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4662,
+"RPL_THEMES": 0.8772,
+"EPL_HBURD": 0.8803,
+"EPL_CROWD": 0.691,
+"EP_DISABL": 22.7,
+"EP_POV150": 63.9
+},
+{
+"FIPS": "42101028901",
+"LOCATION": "Census Tract 289.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4015,
+"RPL_THEMES": 0.9109,
+"EPL_HBURD": 0.922,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 23.7,
+"EP_POV150": 43.5
+},
+{
+"FIPS": "42101028902",
+"LOCATION": "Census Tract 289.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6431,
+"RPL_THEMES": 0.9248,
+"EPL_HBURD": 0.8269,
+"EPL_CROWD": 0.8713,
+"EP_DISABL": 17.4,
+"EP_POV150": 47.1
+},
+{
+"FIPS": "42101029000",
+"LOCATION": "Census Tract 290; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 8182,
+"RPL_THEMES": 0.9814,
+"EPL_HBURD": 0.8426,
+"EPL_CROWD": 0.8511,
+"EP_DISABL": 19.1,
+"EP_POV150": 59.3
+},
+{
+"FIPS": "42101029100",
+"LOCATION": "Census Tract 291; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4316,
+"RPL_THEMES": 0.981,
+"EPL_HBURD": 0.9453,
+"EPL_CROWD": 0.7553,
+"EP_DISABL": 25.2,
+"EP_POV150": 46.9
+},
+{
+"FIPS": "42101029200",
+"LOCATION": "Census Tract 292; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4417,
+"RPL_THEMES": 0.686,
+"EPL_HBURD": 0.3401,
+"EPL_CROWD": 0.5567,
+"EP_DISABL": 20.2,
+"EP_POV150": 11.5
+},
+{
+"FIPS": "42101029300",
+"LOCATION": "Census Tract 293; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3563,
+"RPL_THEMES": 0.908,
+"EPL_HBURD": 0.773,
+"EPL_CROWD": 0.8564,
+"EP_DISABL": 28.5,
+"EP_POV150": 44.8
+},
+{
+"FIPS": "42101029400",
+"LOCATION": "Census Tract 294; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3841,
+"RPL_THEMES": 0.9866,
+"EPL_HBURD": 0.9696,
+"EPL_CROWD": 0.6597,
+"EP_DISABL": 25.5,
+"EP_POV150": 76.5
+},
+{
+"FIPS": "42101029800",
+"LOCATION": "Census Tract 298; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5299,
+"RPL_THEMES": 0.9316,
+"EPL_HBURD": 0.9253,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 22.2,
+"EP_POV150": 48.8
+},
+{
+"FIPS": "42101029900",
+"LOCATION": "Census Tract 299; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4475,
+"RPL_THEMES": 0.9519,
+"EPL_HBURD": 0.9639,
+"EPL_CROWD": 0.8947,
+"EP_DISABL": 26.5,
+"EP_POV150": 58.1
+},
+{
+"FIPS": "42101030000",
+"LOCATION": "Census Tract 300; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 8294,
+"RPL_THEMES": 0.8989,
+"EPL_HBURD": 0.9299,
+"EPL_CROWD": 0.3604,
+"EP_DISABL": 24.3,
+"EP_POV150": 44.1
+},
+{
+"FIPS": "42101030100",
+"LOCATION": "Census Tract 301; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6010,
+"RPL_THEMES": 0.9078,
+"EPL_HBURD": 0.9582,
+"EPL_CROWD": 0.75,
+"EP_DISABL": 23.2,
+"EP_POV150": 53.7
+},
+{
+"FIPS": "42101030200",
+"LOCATION": "Census Tract 302; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 8013,
+"RPL_THEMES": 0.9224,
+"EPL_HBURD": 0.8526,
+"EPL_CROWD": 0.5056,
+"EP_DISABL": 19.6,
+"EP_POV150": 29.2
+},
+{
+"FIPS": "42101030501",
+"LOCATION": "Census Tract 305.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4946,
+"RPL_THEMES": 0.9236,
+"EPL_HBURD": 0.9372,
+"EPL_CROWD": 0.7439,
+"EP_DISABL": 18.6,
+"EP_POV150": 49.6
+},
+{
+"FIPS": "42101030502",
+"LOCATION": "Census Tract 305.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7267,
+"RPL_THEMES": 0.9188,
+"EPL_HBURD": 0.9071,
+"EPL_CROWD": 0.6221,
+"EP_DISABL": 11.1,
+"EP_POV150": 49.5
+},
+{
+"FIPS": "42101030600",
+"LOCATION": "Census Tract 306; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7192,
+"RPL_THEMES": 0.9488,
+"EPL_HBURD": 0.8413,
+"EPL_CROWD": 0.9226,
+"EP_DISABL": 21.1,
+"EP_POV150": 22.2
+},
+{
+"FIPS": "42101030700",
+"LOCATION": "Census Tract 307; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4387,
+"RPL_THEMES": 0.8958,
+"EPL_HBURD": 0.8073,
+"EPL_CROWD": 0.7195,
+"EP_DISABL": 15.8,
+"EP_POV150": 27.1
+},
+{
+"FIPS": "42101030800",
+"LOCATION": "Census Tract 308; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5338,
+"RPL_THEMES": 0.8258,
+"EPL_HBURD": 0.7257,
+"EPL_CROWD": 0.5447,
+"EP_DISABL": 19.6,
+"EP_POV150": 21.1
+},
+{
+"FIPS": "42101030900",
+"LOCATION": "Census Tract 309; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4459,
+"RPL_THEMES": 0.9231,
+"EPL_HBURD": 0.9446,
+"EPL_CROWD": 0.9433,
+"EP_DISABL": 13.6,
+"EP_POV150": 30.0
+},
+{
+"FIPS": "42101031000",
+"LOCATION": "Census Tract 310; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7860,
+"RPL_THEMES": 0.834,
+"EPL_HBURD": 0.8205,
+"EPL_CROWD": 0.8947,
+"EP_DISABL": 7.8,
+"EP_POV150": 36.9
+},
+{
+"FIPS": "42101031101",
+"LOCATION": "Census Tract 311.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4551,
+"RPL_THEMES": 0.8926,
+"EPL_HBURD": 0.6384,
+"EPL_CROWD": 0.5567,
+"EP_DISABL": 15.4,
+"EP_POV150": 35.6
+},
+{
+"FIPS": "42101031102",
+"LOCATION": "Census Tract 311.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4748,
+"RPL_THEMES": 0.9121,
+"EPL_HBURD": 0.9484,
+"EPL_CROWD": 0.691,
+"EP_DISABL": 16.2,
+"EP_POV150": 44.1
+},
+{
+"FIPS": "42101031200",
+"LOCATION": "Census Tract 312; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5125,
+"RPL_THEMES": 0.7826,
+"EPL_HBURD": 0.7841,
+"EPL_CROWD": 0.9077,
+"EP_DISABL": 12.6,
+"EP_POV150": 37.4
+},
+{
+"FIPS": "42101031300",
+"LOCATION": "Census Tract 313; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7227,
+"RPL_THEMES": 0.9552,
+"EPL_HBURD": 0.7606,
+"EPL_CROWD": 0.7057,
+"EP_DISABL": 12.6,
+"EP_POV150": 34.1
+},
+{
+"FIPS": "42101031401",
+"LOCATION": "Census Tract 314.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7461,
+"RPL_THEMES": 0.8952,
+"EPL_HBURD": 0.8039,
+"EPL_CROWD": 0.9463,
+"EP_DISABL": 16.2,
+"EP_POV150": 34.4
+},
+{
+"FIPS": "42101031402",
+"LOCATION": "Census Tract 314.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6039,
+"RPL_THEMES": 0.8851,
+"EPL_HBURD": 0.8861,
+"EPL_CROWD": 0.83,
+"EP_DISABL": 6.9,
+"EP_POV150": 49.9
+},
+{
+"FIPS": "42101031501",
+"LOCATION": "Census Tract 315.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7479,
+"RPL_THEMES": 0.7789,
+"EPL_HBURD": 0.809,
+"EPL_CROWD": 0.6761,
+"EP_DISABL": 12.5,
+"EP_POV150": 39.4
+},
+{
+"FIPS": "42101031502",
+"LOCATION": "Census Tract 315.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3700,
+"RPL_THEMES": 0.9264,
+"EPL_HBURD": 0.8861,
+"EPL_CROWD": 0.6221,
+"EP_DISABL": 11.3,
+"EP_POV150": 43.3
+},
+{
+"FIPS": "42101031600",
+"LOCATION": "Census Tract 316; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6236,
+"RPL_THEMES": 0.6606,
+"EPL_HBURD": 0.8004,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 9.4,
+"EP_POV150": 38.1
+},
+{
+"FIPS": "42101031700",
+"LOCATION": "Census Tract 317; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6109,
+"RPL_THEMES": 0.9268,
+"EPL_HBURD": 0.9746,
+"EPL_CROWD": 0.6597,
+"EP_DISABL": 17.5,
+"EP_POV150": 44.2
+},
+{
+"FIPS": "42101031800",
+"LOCATION": "Census Tract 318; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4086,
+"RPL_THEMES": 0.7142,
+"EPL_HBURD": 0.4421,
+"EPL_CROWD": 0.7439,
+"EP_DISABL": 15.2,
+"EP_POV150": 29.5
+},
+{
+"FIPS": "42101031900",
+"LOCATION": "Census Tract 319; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5354,
+"RPL_THEMES": 0.931,
+"EPL_HBURD": 0.9613,
+"EPL_CROWD": 0.7195,
+"EP_DISABL": 20.7,
+"EP_POV150": 42.8
+},
+{
+"FIPS": "42101032000",
+"LOCATION": "Census Tract 320; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7873,
+"RPL_THEMES": 0.7416,
+"EPL_HBURD": 0.7301,
+"EPL_CROWD": 0.4295,
+"EP_DISABL": 12.5,
+"EP_POV150": 38.2
+},
+{
+"FIPS": "42101032100",
+"LOCATION": "Census Tract 321; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3801,
+"RPL_THEMES": 0.7709,
+"EPL_HBURD": 0.8969,
+"EPL_CROWD": 0.4461,
+"EP_DISABL": 14.1,
+"EP_POV150": 28.7
+},
+{
+"FIPS": "42101032300",
+"LOCATION": "Census Tract 323; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3302,
+"RPL_THEMES": 0.9678,
+"EPL_HBURD": 0.9739,
+"EPL_CROWD": 0.4919,
+"EP_DISABL": 26.7,
+"EP_POV150": 49.6
+},
+{
+"FIPS": "42101032500",
+"LOCATION": "Census Tract 325; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6195,
+"RPL_THEMES": 0.8802,
+"EPL_HBURD": 0.833,
+"EPL_CROWD": 0.3391,
+"EP_DISABL": 25.7,
+"EP_POV150": 36.7
+},
+{
+"FIPS": "42101032600",
+"LOCATION": "Census Tract 326; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7012,
+"RPL_THEMES": 0.6432,
+"EPL_HBURD": 0.1244,
+"EPL_CROWD": 0.7126,
+"EP_DISABL": 10.7,
+"EP_POV150": 25.3
+},
+{
+"FIPS": "42101032900",
+"LOCATION": "Census Tract 329; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3656,
+"RPL_THEMES": 0.8037,
+"EPL_HBURD": 0.8526,
+"EPL_CROWD": 0.4461,
+"EP_DISABL": 16.1,
+"EP_POV150": 21.6
+},
+{
+"FIPS": "42101033000",
+"LOCATION": "Census Tract 330; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 10323,
+"RPL_THEMES": 0.8935,
+"EPL_HBURD": 0.8373,
+"EPL_CROWD": 0.8017,
+"EP_DISABL": 17.7,
+"EP_POV150": 45.2
+},
+{
+"FIPS": "42101033101",
+"LOCATION": "Census Tract 331.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5402,
+"RPL_THEMES": 0.7973,
+"EPL_HBURD": 0.7661,
+"EPL_CROWD": 0.7195,
+"EP_DISABL": 14.3,
+"EP_POV150": 29.8
+},
+{
+"FIPS": "42101033102",
+"LOCATION": "Census Tract 331.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3891,
+"RPL_THEMES": 0.725,
+"EPL_HBURD": 0.6459,
+"EPL_CROWD": 0.3967,
+"EP_DISABL": 9.9,
+"EP_POV150": 23.2
+},
+{
+"FIPS": "42101033200",
+"LOCATION": "Census Tract 332; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3077,
+"RPL_THEMES": 0.6938,
+"EPL_HBURD": 0.719,
+"EPL_CROWD": 0.6221,
+"EP_DISABL": 9.3,
+"EP_POV150": 32.7
+},
+{
+"FIPS": "42101033300",
+"LOCATION": "Census Tract 333; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3730,
+"RPL_THEMES": 0.7336,
+"EPL_HBURD": 0.5774,
+"EPL_CROWD": 0.4919,
+"EP_DISABL": 18.9,
+"EP_POV150": 20.4
+},
+{
+"FIPS": "42101033400",
+"LOCATION": "Census Tract 334; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5457,
+"RPL_THEMES": 0.9576,
+"EPL_HBURD": 0.7172,
+"EPL_CROWD": 0.8094,
+"EP_DISABL": 14.0,
+"EP_POV150": 29.5
+},
+{
+"FIPS": "42101033500",
+"LOCATION": "Census Tract 335; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4077,
+"RPL_THEMES": 0.9605,
+"EPL_HBURD": 0.9539,
+"EPL_CROWD": 0.8877,
+"EP_DISABL": 9.0,
+"EP_POV150": 33.2
+},
+{
+"FIPS": "42101033600",
+"LOCATION": "Census Tract 336; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6285,
+"RPL_THEMES": 0.8495,
+"EPL_HBURD": 0.8222,
+"EPL_CROWD": 0.7057,
+"EP_DISABL": 13.2,
+"EP_POV150": 45.6
+},
+{
+"FIPS": "42101033701",
+"LOCATION": "Census Tract 337.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6779,
+"RPL_THEMES": 0.9147,
+"EPL_HBURD": 0.7301,
+"EPL_CROWD": 0.9175,
+"EP_DISABL": 17.9,
+"EP_POV150": 28.6
+},
+{
+"FIPS": "42101033702",
+"LOCATION": "Census Tract 337.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4489,
+"RPL_THEMES": 0.4298,
+"EPL_HBURD": 0.3217,
+"EPL_CROWD": 0.2983,
+"EP_DISABL": 19.1,
+"EP_POV150": 11.6
+},
+{
+"FIPS": "42101033800",
+"LOCATION": "Census Tract 338; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6526,
+"RPL_THEMES": 0.7447,
+"EPL_HBURD": 0.6926,
+"EPL_CROWD": 0.5193,
+"EP_DISABL": 17.7,
+"EP_POV150": 14.7
+},
+{
+"FIPS": "42101033900",
+"LOCATION": "Census Tract 339; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3066,
+"RPL_THEMES": 0.7396,
+"EPL_HBURD": 0.7586,
+"EPL_CROWD": 0.4136,
+"EP_DISABL": 27.4,
+"EP_POV150": 22.6
+},
+{
+"FIPS": "42101034000",
+"LOCATION": "Census Tract 340; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3185,
+"RPL_THEMES": 0.3787,
+"EPL_HBURD": 0.2777,
+"EPL_CROWD": 0.3391,
+"EP_DISABL": 15.0,
+"EP_POV150": 7.2
+},
+{
+"FIPS": "42101034100",
+"LOCATION": "Census Tract 341; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5828,
+"RPL_THEMES": 0.6715,
+"EPL_HBURD": 0.5085,
+"EPL_CROWD": 0.738,
+"EP_DISABL": 18.3,
+"EP_POV150": 17.1
+},
+{
+"FIPS": "42101034200",
+"LOCATION": "Census Tract 342; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3621,
+"RPL_THEMES": 0.7734,
+"EPL_HBURD": 0.8526,
+"EPL_CROWD": 0.3188,
+"EP_DISABL": 19.3,
+"EP_POV150": 23.7
+},
+{
+"FIPS": "42101034400",
+"LOCATION": "Census Tract 344; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 8014,
+"RPL_THEMES": 0.4621,
+"EPL_HBURD": 0.2596,
+"EPL_CROWD": 0.4295,
+"EP_DISABL": 13.4,
+"EP_POV150": 7.5
+},
+{
+"FIPS": "42101034501",
+"LOCATION": "Census Tract 345.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4955,
+"RPL_THEMES": 0.8844,
+"EPL_HBURD": 0.9196,
+"EPL_CROWD": 0.9455,
+"EP_DISABL": 13.8,
+"EP_POV150": 29.0
+},
+{
+"FIPS": "42101034502",
+"LOCATION": "Census Tract 345.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5299,
+"RPL_THEMES": 0.8727,
+"EPL_HBURD": 0.8803,
+"EPL_CROWD": 0.8999,
+"EP_DISABL": 17.5,
+"EP_POV150": 21.8
+},
+{
+"FIPS": "42101034600",
+"LOCATION": "Census Tract 346; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2679,
+"RPL_THEMES": 0.6539,
+"EPL_HBURD": 0.9136,
+"EPL_CROWD": 0.7608,
+"EP_DISABL": 15.7,
+"EP_POV150": 17.1
+},
+{
+"FIPS": "42101034701",
+"LOCATION": "Census Tract 347.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7628,
+"RPL_THEMES": 0.6811,
+"EPL_HBURD": 0.7129,
+"EPL_CROWD": 0.7553,
+"EP_DISABL": 12.7,
+"EP_POV150": 18.2
+},
+{
+"FIPS": "42101034702",
+"LOCATION": "Census Tract 347.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3475,
+"RPL_THEMES": 0.339,
+"EPL_HBURD": 0.3585,
+"EPL_CROWD": 0.5567,
+"EP_DISABL": 13.6,
+"EP_POV150": 9.0
+},
+{
+"FIPS": "42101034801",
+"LOCATION": "Census Tract 348.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4719,
+"RPL_THEMES": 0.401,
+"EPL_HBURD": 0.5969,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 11.3,
+"EP_POV150": 17.5
+},
+{
+"FIPS": "42101034802",
+"LOCATION": "Census Tract 348.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5716,
+"RPL_THEMES": 0.458,
+"EPL_HBURD": 0.7803,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 11.8,
+"EP_POV150": 14.3
+},
+{
+"FIPS": "42101034803",
+"LOCATION": "Census Tract 348.03; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3941,
+"RPL_THEMES": 0.5229,
+"EPL_HBURD": 0.431,
+"EPL_CROWD": 0.3604,
+"EP_DISABL": 14.2,
+"EP_POV150": 19.2
+},
+{
+"FIPS": "42101034900",
+"LOCATION": "Census Tract 349; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5398,
+"RPL_THEMES": 0.7576,
+"EPL_HBURD": 0.6831,
+"EPL_CROWD": 0.4295,
+"EP_DISABL": 26.5,
+"EP_POV150": 31.3
+},
+{
+"FIPS": "42101035100",
+"LOCATION": "Census Tract 351; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3852,
+"RPL_THEMES": 0.596,
+"EPL_HBURD": 0.809,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 21.7,
+"EP_POV150": 23.2
+},
+{
+"FIPS": "42101035200",
+"LOCATION": "Census Tract 352; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4578,
+"RPL_THEMES": 0.278,
+"EPL_HBURD": 0.2777,
+"EPL_CROWD": 0.3792,
+"EP_DISABL": 10.6,
+"EP_POV150": 8.0
+},
+{
+"FIPS": "42101035301",
+"LOCATION": "Census Tract 353.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5111,
+"RPL_THEMES": 0.3994,
+"EPL_HBURD": 0.4724,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 13.7,
+"EP_POV150": 10.0
+},
+{
+"FIPS": "42101035302",
+"LOCATION": "Census Tract 353.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4691,
+"RPL_THEMES": 0.6325,
+"EPL_HBURD": 0.6785,
+"EPL_CROWD": 0.4622,
+"EP_DISABL": 14.3,
+"EP_POV150": 15.0
+},
+{
+"FIPS": "42101035500",
+"LOCATION": "Census Tract 355; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 7591,
+"RPL_THEMES": 0.6958,
+"EPL_HBURD": 0.719,
+"EPL_CROWD": 0.7553,
+"EP_DISABL": 12.5,
+"EP_POV150": 19.1
+},
+{
+"FIPS": "42101035601",
+"LOCATION": "Census Tract 356.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5287,
+"RPL_THEMES": 0.7464,
+"EPL_HBURD": 0.8345,
+"EPL_CROWD": 0.3967,
+"EP_DISABL": 18.3,
+"EP_POV150": 10.7
+},
+{
+"FIPS": "42101035602",
+"LOCATION": "Census Tract 356.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3579,
+"RPL_THEMES": 0.5914,
+"EPL_HBURD": 0.3846,
+"EPL_CROWD": 0.6505,
+"EP_DISABL": 14.8,
+"EP_POV150": 5.2
+},
+{
+"FIPS": "42101035701",
+"LOCATION": "Census Tract 357.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4771,
+"RPL_THEMES": 0.8677,
+"EPL_HBURD": 0.8628,
+"EPL_CROWD": 0.8733,
+"EP_DISABL": 13.3,
+"EP_POV150": 23.7
+},
+{
+"FIPS": "42101035702",
+"LOCATION": "Census Tract 357.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4781,
+"RPL_THEMES": 0.5385,
+"EPL_HBURD": 0.869,
+"EPL_CROWD": 0.6683,
+"EP_DISABL": 10.0,
+"EP_POV150": 23.5
+},
+{
+"FIPS": "42101035800",
+"LOCATION": "Census Tract 358; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6152,
+"RPL_THEMES": 0.723,
+"EPL_HBURD": 0.859,
+"EPL_CROWD": 0.5801,
+"EP_DISABL": 15.5,
+"EP_POV150": 32.2
+},
+{
+"FIPS": "42101035900",
+"LOCATION": "Census Tract 359; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4952,
+"RPL_THEMES": 0.6765,
+"EPL_HBURD": 0.874,
+"EPL_CROWD": 0.4295,
+"EP_DISABL": 18.1,
+"EP_POV150": 26.7
+},
+{
+"FIPS": "42101036000",
+"LOCATION": "Census Tract 360; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3437,
+"RPL_THEMES": 0.8428,
+"EPL_HBURD": 0.8455,
+"EPL_CROWD": 0.5056,
+"EP_DISABL": 20.8,
+"EP_POV150": 19.6
+},
+{
+"FIPS": "42101036100",
+"LOCATION": "Census Tract 361; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4160,
+"RPL_THEMES": 0.4397,
+"EPL_HBURD": 0.5652,
+"EPL_CROWD": 0.691,
+"EP_DISABL": 7.8,
+"EP_POV150": 6.7
+},
+{
+"FIPS": "42101036201",
+"LOCATION": "Census Tract 362.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5299,
+"RPL_THEMES": 0.5789,
+"EPL_HBURD": 0.2487,
+"EPL_CROWD": 0.6761,
+"EP_DISABL": 16.7,
+"EP_POV150": 15.1
+},
+{
+"FIPS": "42101036202",
+"LOCATION": "Census Tract 362.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5856,
+"RPL_THEMES": 0.3553,
+"EPL_HBURD": 0.446,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 14.1,
+"EP_POV150": 10.2
+},
+{
+"FIPS": "42101036203",
+"LOCATION": "Census Tract 362.03; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4788,
+"RPL_THEMES": 0.349,
+"EPL_HBURD": 0.2556,
+"EPL_CROWD": 0.6023,
+"EP_DISABL": 16.3,
+"EP_POV150": 10.4
+},
+{
+"FIPS": "42101036301",
+"LOCATION": "Census Tract 363.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4073,
+"RPL_THEMES": 0.5659,
+"EPL_HBURD": 0.6329,
+"EPL_CROWD": 0.5447,
+"EP_DISABL": 16.8,
+"EP_POV150": 25.6
+},
+{
+"FIPS": "42101036302",
+"LOCATION": "Census Tract 363.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4111,
+"RPL_THEMES": 0.6013,
+"EPL_HBURD": 0.732,
+"EPL_CROWD": 0.8665,
+"EP_DISABL": 12.9,
+"EP_POV150": 18.4
+},
+{
+"FIPS": "42101036303",
+"LOCATION": "Census Tract 363.03; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6840,
+"RPL_THEMES": 0.1375,
+"EPL_HBURD": 0.2095,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 10.7,
+"EP_POV150": 8.3
+},
+{
+"FIPS": "42101036400",
+"LOCATION": "Census Tract 364; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1004,
+"RPL_THEMES": 0.3239,
+"EPL_HBURD": 0.4095,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 27.6,
+"EP_POV150": 31.5
+},
+{
+"FIPS": "42101036501",
+"LOCATION": "Census Tract 365.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4831,
+"RPL_THEMES": 0.7202,
+"EPL_HBURD": 0.7257,
+"EPL_CROWD": 0.7126,
+"EP_DISABL": 20.0,
+"EP_POV150": 15.8
+},
+{
+"FIPS": "42101036502",
+"LOCATION": "Census Tract 365.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4284,
+"RPL_THEMES": 0.1068,
+"EPL_HBURD": 0.1353,
+"EPL_CROWD": 0.2983,
+"EP_DISABL": 9.8,
+"EP_POV150": 8.2
+},
+{
+"FIPS": "42101036600",
+"LOCATION": "Census Tract 366; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2240,
+"RPL_THEMES": 0.2748,
+"EPL_HBURD": 0.2413,
+"EPL_CROWD": 0.75,
+"EP_DISABL": 8.7,
+"EP_POV150": 5.8
+},
+{
+"FIPS": "42101036700",
+"LOCATION": "Census Tract 367; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3611,
+"RPL_THEMES": 0.0468,
+"EPL_HBURD": 0.0531,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 5.7,
+"EP_POV150": 11.7
+},
+{
+"FIPS": "42101036901",
+"LOCATION": "Census Tract 369.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 25,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101036902",
+"LOCATION": "Census Tract 369.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6267,
+"RPL_THEMES": 0.5351,
+"EPL_HBURD": 0.9656,
+"EPL_CROWD": 0.7756,
+"EP_DISABL": 5.6,
+"EP_POV150": 49.7
+},
+{
+"FIPS": "42101037200",
+"LOCATION": "Census Tract 372; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3918,
+"RPL_THEMES": 0.7714,
+"EPL_HBURD": 0.6785,
+"EPL_CROWD": 0.8979,
+"EP_DISABL": 9.3,
+"EP_POV150": 28.9
+},
+{
+"FIPS": "42101037300",
+"LOCATION": "Census Tract 373; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 6427,
+"RPL_THEMES": 0.4423,
+"EPL_HBURD": 0.2521,
+"EPL_CROWD": 0.3604,
+"EP_DISABL": 12.3,
+"EP_POV150": 10.7
+},
+{
+"FIPS": "42101037500",
+"LOCATION": "Census Tract 375; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3700,
+"RPL_THEMES": 0.6289,
+"EPL_HBURD": 0.654,
+"EPL_CROWD": 0.3967,
+"EP_DISABL": 10.2,
+"EP_POV150": 20.6
+},
+{
+"FIPS": "42101037600",
+"LOCATION": "Census Tract 376; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3304,
+"RPL_THEMES": 0.6256,
+"EPL_HBURD": 0.3217,
+"EPL_CROWD": 0.9046,
+"EP_DISABL": 14.3,
+"EP_POV150": 26.2
+},
+{
+"FIPS": "42101037700",
+"LOCATION": "Census Tract 377; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5349,
+"RPL_THEMES": 0.8111,
+"EPL_HBURD": 0.9618,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 18.3,
+"EP_POV150": 67.8
+},
+{
+"FIPS": "42101037800",
+"LOCATION": "Census Tract 378; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2215,
+"RPL_THEMES": 0.3634,
+"EPL_HBURD": 0.8039,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 18.6,
+"EP_POV150": 14.6
+},
+{
+"FIPS": "42101037900",
+"LOCATION": "Census Tract 379; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 5105,
+"RPL_THEMES": 0.4423,
+"EPL_HBURD": 0.4623,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 15.3,
+"EP_POV150": 24.7
+},
+{
+"FIPS": "42101038000",
+"LOCATION": "Census Tract 380; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2545,
+"RPL_THEMES": 0.9313,
+"EPL_HBURD": 0.8399,
+"EPL_CROWD": 0.9108,
+"EP_DISABL": 19.6,
+"EP_POV150": 38.8
+},
+{
+"FIPS": "42101038100",
+"LOCATION": "Census Tract 381; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 780,
+"RPL_THEMES": 0.8878,
+"EPL_HBURD": 0.9071,
+"EPL_CROWD": 0.6415,
+"EP_DISABL": 21.8,
+"EP_POV150": 38.3
+},
+{
+"FIPS": "42101038200",
+"LOCATION": "Census Tract 382; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2819,
+"RPL_THEMES": 0.907,
+"EPL_HBURD": 0.622,
+"EPL_CROWD": 0.7254,
+"EP_DISABL": 34.7,
+"EP_POV150": 41.1
+},
+{
+"FIPS": "42101038301",
+"LOCATION": "Census Tract 383.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2356,
+"RPL_THEMES": 0.9631,
+"EPL_HBURD": 0.9505,
+"EPL_CROWD": 0.8165,
+"EP_DISABL": 17.1,
+"EP_POV150": 56.0
+},
+{
+"FIPS": "42101038400",
+"LOCATION": "Census Tract 384; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2529,
+"RPL_THEMES": 0.1652,
+"EPL_HBURD": 0.2596,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 13.9,
+"EP_POV150": 3.2
+},
+{
+"FIPS": "42101038500",
+"LOCATION": "Census Tract 385; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1843,
+"RPL_THEMES": 0.1434,
+"EPL_HBURD": 0.6589,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 12.2,
+"EP_POV150": 7.5
+},
+{
+"FIPS": "42101038600",
+"LOCATION": "Census Tract 386; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1395,
+"RPL_THEMES": 0.1313,
+"EPL_HBURD": 0.1678,
+"EPL_CROWD": 0.3792,
+"EP_DISABL": 7.6,
+"EP_POV150": 1.6
+},
+{
+"FIPS": "42101038700",
+"LOCATION": "Census Tract 387; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 2559,
+"RPL_THEMES": 0.159,
+"EPL_HBURD": 0.594,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 7.2,
+"EP_POV150": 11.0
+},
+{
+"FIPS": "42101038800",
+"LOCATION": "Census Tract 388; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3956,
+"RPL_THEMES": 0.2544,
+"EPL_HBURD": 0.1195,
+"EPL_CROWD": 0.4622,
+"EP_DISABL": 8.8,
+"EP_POV150": 8.4
+},
+{
+"FIPS": "42101038900",
+"LOCATION": "Census Tract 389; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3429,
+"RPL_THEMES": 0.9094,
+"EPL_HBURD": 0.6764,
+"EPL_CROWD": 0.6505,
+"EP_DISABL": 22.8,
+"EP_POV150": 26.2
+},
+{
+"FIPS": "42101039001",
+"LOCATION": "Census Tract 390.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4047,
+"RPL_THEMES": 0.8737,
+"EPL_HBURD": 0.9653,
+"EPL_CROWD": 0.691,
+"EP_DISABL": 15.5,
+"EP_POV150": 49.4
+},
+{
+"FIPS": "42101039002",
+"LOCATION": "Census Tract 390.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 4685,
+"RPL_THEMES": 0.8794,
+"EPL_HBURD": 0.5314,
+"EPL_CROWD": 0.6597,
+"EP_DISABL": 22.5,
+"EP_POV150": 46.3
+},
+{
+"FIPS": "42101039100",
+"LOCATION": "Census Tract 391; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 3248,
+"RPL_THEMES": 0.7483,
+"EPL_HBURD": 0.8715,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 28.5,
+"EP_POV150": 60.7
+},
+{
+"FIPS": "42101980001",
+"LOCATION": "Census Tract 9800.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980002",
+"LOCATION": "Census Tract 9800.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980003",
+"LOCATION": "Census Tract 9800.03; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980100",
+"LOCATION": "Census Tract 9801; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 307,
+"RPL_THEMES": 0.0004,
+"EPL_HBURD": 0.0,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 0.0,
+"EP_POV150": 0.0
+},
+{
+"FIPS": "42101980200",
+"LOCATION": "Census Tract 9802; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 405,
+"RPL_THEMES": 0.1592,
+"EPL_HBURD": 0.0,
+"EPL_CROWD": 0.0,
+"EP_DISABL": 9.5,
+"EP_POV150": 37.9
+},
+{
+"FIPS": "42101980300",
+"LOCATION": "Census Tract 9803; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980400",
+"LOCATION": "Census Tract 9804; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980500",
+"LOCATION": "Census Tract 9805; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980600",
+"LOCATION": "Census Tract 9806; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980701",
+"LOCATION": "Census Tract 9807.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980702",
+"LOCATION": "Census Tract 9807.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980800",
+"LOCATION": "Census Tract 9808; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980901",
+"LOCATION": "Census Tract 9809.01; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980902",
+"LOCATION": "Census Tract 9809.02; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980903",
+"LOCATION": "Census Tract 9809.03; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980904",
+"LOCATION": "Census Tract 9809.04; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980905",
+"LOCATION": "Census Tract 9809.05; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101980906",
+"LOCATION": "Census Tract 9809.06; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101989100",
+"LOCATION": "Census Tract 9891; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 1265,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": 0.0,
+"EP_POV150": 68.4
+},
+{
+"FIPS": "42101989200",
+"LOCATION": "Census Tract 9892; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 0,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+},
+{
+"FIPS": "42101989300",
+"LOCATION": "Census Tract 9893; Philadelphia County; Pennsylvania",
+"E_TOTPOP": 127,
+"RPL_THEMES": -999.0,
+"EPL_HBURD": -999.0,
+"EPL_CROWD": -999.0,
+"EP_DISABL": -999.0,
+"EP_POV150": -999.0
+}
+]
+}

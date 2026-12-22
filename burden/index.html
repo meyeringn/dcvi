@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Climate Burden Index</title>
+  <meta name="description" content="Look up the cumulative climate burden of every Philadelphia census tract, built from CDC/ATSDR environmental justice and social vulnerability data. Open, reproducible, and free." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://meyeringn.github.io/dcvi/burden/" />
+  <meta property="og:title" content="Climate Burden Index" />
+  <meta property="og:description" content="Look up the cumulative climate burden of every Philadelphia census tract, built from CDC/ATSDR environmental justice and social vulnerability data. Open, reproducible, and free." />
+  <meta property="og:image" content="https://meyeringn.github.io/dcvi/burden/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Share card for the Climate Burden Index: one open score for all 388 Philadelphia census tracts with residents. A bar splits the tracts into tiers: Critical 135, High 152, Elevated 47, Moderate 36, Lower 18." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:         #0a0c0f;
+      --surface:    #111318;
+      --border:     #1e2128;
+      --critical:   #e63946;
+      --high:       #f4a261;
+      --elevated:   #e9c46a;
+      --moderate:   #52b788;
+      --lower:      #4a5568;
+      --text:       #e8eaf0;
+      --muted:      #7a8394;
+      --accent:     #ec4452; /* text on dark: 4.9:1 on --surface (WCAG AA) */
+      --accent-fill: #c8303c; /* button fill behind white text: 5.3:1 */
+      --mono:       'DM Mono', monospace;
+      --display:    'Bebas Neue', sans-serif;
+      --serif:      'Newsreader', serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 1000; padding: .7rem 1rem; border-radius: 6px;
+                 background: var(--elevated); color: #0a0c0f; font-family: var(--mono); font-weight: 500; text-decoration: none; }
+    .skip-link:focus { top: 1rem; outline: 3px solid var(--text); outline-offset: 2px; }
+
+    html, body { overflow-x: clip; }
+    #result-card table th, #result-card table td { padding: 0.55rem 0.75rem 0.55rem 0; vertical-align: middle; }
+    #result-card table th:last-child, #result-card table td:last-child { padding-right: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--serif);
+      font-size: 18px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ── NOISE TEXTURE OVERLAY ── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 1000;
+      opacity: 0.4;
+    }
+
+    /* ── HEADER ── */
+    header {
+      position: relative;
+      min-height: 100vh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      padding: 2rem;
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .header-grid-lines {
+      position: absolute;
+      inset: 0;
+      background-image:
+        repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(255,255,255,0.03) 80px),
+        repeating-linear-gradient(90deg, transparent, transparent 79px, rgba(255,255,255,0.03) 80px);
+      pointer-events: none;
+    }
+
+    .header-glow {
+      position: absolute;
+      top: -200px;
+      right: -200px;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(ellipse, rgba(230,57,70,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 10;
+    }
+
+    .nav-logo {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      text-decoration: none;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      z-index: 10;
+      padding: 4rem 0;
+    }
+
+    .hero-eyebrow {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      color: var(--accent);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      display: block;
+      width: 2rem;
+      height: 1px;
+      background: var(--accent);
+    }
+
+    h1 {
+      font-family: var(--display);
+      font-size: clamp(5rem, 14vw, 14rem);
+      line-height: 0.9;
+      letter-spacing: 0.01em;
+      color: var(--text);
+      margin-bottom: 2rem;
+    }
+
+    h1 span {
+      display: block;
+      color: var(--accent);
+    }
+
+    .hero-sub {
+      max-width: 560px;
+      font-size: 1.15rem;
+      color: var(--muted);
+      font-style: italic;
+      line-height: 1.7;
+      margin-bottom: 3rem;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 0.85rem 2rem;
+      border: 1px solid;
+      transition: all 0.2s;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: var(--accent-fill);
+      border-color: var(--accent-fill);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--accent);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border-color: var(--border);
+      color: var(--muted);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--muted);
+      color: var(--text);
+    }
+
+    .hero-stat-strip {
+      position: relative;
+      z-index: 10;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--border);
+      padding-top: 2rem;
+      gap: 0;
+    }
+
+    .stat-item {
+      padding: 1rem 0;
+      border-right: 1px solid var(--border);
+    }
+
+    .stat-item:last-child { border-right: none; }
+
+    .stat-number {
+      font-family: var(--display);
+      font-size: 2.5rem;
+      color: var(--accent);
+      line-height: 1;
+      display: block;
+    }
+
+    .stat-label {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      color: var(--muted);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-top: 0.25rem;
+      display: block;
+    }
+
+    /* ── LOOKUP SECTION ── */
+    .lookup-section {
+      padding: 6rem 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      color: var(--accent);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .section-label::before {
+      content: '';
+      display: block;
+      width: 2rem;
+      height: 1px;
+      background: var(--accent);
+    }
+
+    h2 {
+      font-family: var(--display);
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      line-height: 1;
+      margin-bottom: 1.5rem;
+    }
+
+    .lookup-input-row {
+      display: flex;
+      gap: 0;
+      margin: 2.5rem 0;
+      border: 1px solid var(--border);
+    }
+
+    .lookup-input {
+      flex: 1;
+      background: var(--surface);
+      border: none;
+      outline: none;
+      padding: 1.25rem 1.5rem;
+      font-family: var(--mono);
+      font-size: 1.1rem;
+      color: var(--text);
+      letter-spacing: 0.1em;
+    }
+
+    .lookup-input::placeholder { color: var(--muted); }
+
+    .lookup-input:focus { background: #161820; }
+
+    .lookup-btn {
+      background: var(--accent-fill);
+      border: none;
+      color: white;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 1.25rem 2rem;
+      cursor: pointer;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+
+    .lookup-btn:hover { background: #c1121f; }
+
+    /* ── RESULT CARD ── */
+    #result-container {
+      display: none;
+      animation: fadeIn 0.4s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .result-card {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 2.5rem;
+    }
+
+    .result-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .result-location {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    .result-score-big {
+      font-family: var(--display);
+      font-size: 5rem;
+      line-height: 1;
+    }
+
+    .result-tier-badge {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.4rem 1rem;
+      border: 1px solid;
+      display: inline-block;
+      margin-top: 0.5rem;
+    }
+
+    .result-plain-english {
+      font-style: italic;
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 500px;
+      line-height: 1.6;
+    }
+
+    /* Component bars */
+    .components-label {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      color: var(--muted);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .component-row {
+      display: grid;
+      grid-template-columns: 180px 1fr 50px;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .component-name {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+
+    .bar-track {
+      background: var(--border);
+      height: 6px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      width: 0%;
+    }
+
+    .component-value {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--text);
+      text-align: right;
+    }
+
+    .result-driver {
+      margin-top: 1.5rem;
+      padding: 1rem 1.25rem;
+      background: rgba(230, 57, 70, 0.08);
+      border-left: 2px solid var(--accent);
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+
+    .result-driver strong { color: var(--text); }
+
+    /* ── METHODOLOGY STRIP ── */
+    .methodology-strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 5rem 2rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .method-left h2 {
+      margin-bottom: 1rem;
+    }
+
+    .method-left p {
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+    }
+
+    .variable-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .variable-table th {
+      font-family: var(--mono);
+      font-size: 0.6rem;
+      color: var(--muted);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      text-align: left;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .variable-table td {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    .variable-table td:first-child { color: var(--text); }
+    .variable-table td:nth-child(2) {
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .variable-table td:last-child { color: var(--muted); font-size: 0.65rem; }
+
+    /* ── TIER LEGEND ── */
+    .tier-section {
+      padding: 5rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .tier-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1px;
+      background: var(--border);
+      margin-top: 2.5rem;
+      border: 1px solid var(--border);
+    }
+
+    .tier-cell {
+      background: var(--surface);
+      padding: 1.5rem 1.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tier-cell::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+    }
+
+    .tier-cell.critical::before  { background: var(--critical); }
+    .tier-cell.high::before      { background: var(--high); }
+    .tier-cell.elevated::before  { background: var(--elevated); }
+    .tier-cell.moderate::before  { background: var(--moderate); }
+    .tier-cell.lower::before     { background: var(--lower); }
+
+    .tier-range {
+      font-family: var(--display);
+      font-size: 1.75rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .tier-cell.critical  .tier-range { color: var(--critical); }
+    .tier-cell.high      .tier-range { color: var(--high); }
+    .tier-cell.elevated  .tier-range { color: var(--elevated); }
+    .tier-cell.moderate  .tier-range { color: var(--moderate); }
+    .tier-cell.lower     .tier-range { color: var(--muted); } /* --lower is 2.5:1 on --surface; --muted keeps the grey at 4.9:1 */
+
+    .tier-name {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .tier-desc {
+      font-family: var(--serif);
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* ── EQUITY STATEMENT ── */
+    .equity-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 6rem 2rem;
+    }
+
+    .equity-inner {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .equity-inner blockquote {
+      font-family: var(--serif);
+      font-size: clamp(1.3rem, 3vw, 1.75rem);
+      font-style: italic;
+      line-height: 1.6;
+      color: var(--text);
+      border-left: 3px solid var(--accent);
+      padding-left: 2rem;
+      margin: 2rem 0;
+    }
+
+    .equity-inner p {
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 1rem;
+      font-size: 1rem;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      padding: 3rem 2rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    footer p {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    footer a:hover { color: var(--text); }
+
+    .footer-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .footer-links a {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* ── SCROLLING TICKER ── */
+    .ticker-wrapper {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+      padding: 0.75rem 0;
+      background: var(--surface);
+    }
+
+    .ticker-track {
+      display: flex;
+      white-space: nowrap;
+      animation: ticker 30s linear infinite;
+    }
+
+    .ticker-item {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding: 0 3rem;
+    }
+
+    .ticker-item span {
+      color: var(--accent);
+      margin-right: 0.5rem;
+    }
+
+    @keyframes ticker {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+
+    .ticker-wrapper { position: relative; }
+    .ticker-wrapper:hover .ticker-track,
+    .ticker-wrapper:focus-within .ticker-track,
+    .ticker-wrapper.paused .ticker-track { animation-play-state: paused; }
+    .ticker-toggle {
+      position: absolute; right: 0.5rem; top: 50%; transform: translateY(-50%);
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
+      font-family: var(--mono); font-size: 0.65rem; padding: 0.25rem 0.6rem; cursor: pointer; z-index: 1;
+    }
+    .ticker-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) {
+      .ticker-track { animation: none; flex-wrap: wrap; white-space: normal; row-gap: 0.5rem; }
+      .ticker-track [aria-hidden="true"] { display: none; }
+      .ticker-toggle { display: none; }
+      .result-card, .bar-fill { animation: none !important; transition: none !important; }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      h1 { font-size: 4.5rem; }
+      .hero-stat-strip { grid-template-columns: repeat(2, 1fr); }
+      .methodology-strip { grid-template-columns: 1fr; gap: 2rem; }
+      .tier-grid { grid-template-columns: 1fr 1fr; }
+      .component-row { grid-template-columns: 140px 1fr 40px; }
+    }
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the lookup</a>
+
+<!-- ── HEADER ── -->
+<header>
+  <div class="header-grid-lines"></div>
+  <div class="header-glow"></div>
+
+  <nav>
+    <span class="nav-logo">CBI · v1.0 · 2026</span>
+    <ul class="nav-links">
+      <li><a href="#lookup">Lookup</a></li>
+      <li><a href="#methodology">Methodology</a></li>
+      <li><a href="https://github.com/meyeringn/dcvi/tree/main/burden" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://github.com/meyeringn/dcvi/blob/main/burden/policy-uses.md" target="_blank" rel="noopener">Policy Uses</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-eyebrow">Open · Reproducible · Built to be used</div>
+    <h1>Climate<span>Burden</span>Index</h1>
+    <p class="hero-sub">
+      A composite equity score for every census tract in Philadelphia, ranked against every census tract in the U.S. — measuring not just where climate hazards hit hardest, but who has the fewest resources to survive them.
+    </p>
+    <div class="hero-ctas">
+      <a href="#lookup" class="btn btn-primary">Look Up Your Neighborhood</a>
+      <a href="https://github.com/meyeringn/dcvi/tree/main/burden" target="_blank" class="btn btn-ghost" rel="noopener">View on GitHub</a>
+    </div>
+  </div>
+
+  <div class="hero-stat-strip">
+    <div class="stat-item">
+      <span class="stat-number" id="stat-scored">388</span>
+      <span class="stat-label">Philadelphia Tracts Scored</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number" id="stat-compared">82,744</span>
+      <span class="stat-label">U.S. Tracts Compared</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">0</span>
+      <span class="stat-label">Proprietary Inputs</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">100%</span>
+      <span class="stat-label">Open Source Pipeline</span>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1" style="outline:none">
+
+<!-- ── TICKER ── -->
+<div class="ticker-wrapper" id="ticker">
+  <button type="button" class="ticker-toggle" id="ticker-toggle" aria-pressed="false">Pause</button>
+  <div class="ticker-track">
+    <span class="ticker-item"><span>●</span> Heat is the deadliest U.S. climate hazard</span>
+    <span class="ticker-item"><span>●</span> <span data-fill="minority-gap">Philadelphia tracts with more residents of color score higher</span></span>
+    <span class="ticker-item"><span>●</span> <span data-fill="high-share">Most Philadelphia tracts score High or Critical nationally</span></span>
+    <span class="ticker-item"><span>●</span> <span data-fill="disabled-gap">Tracts with more Disabled residents carry more climate burden</span></span>
+    <span class="ticker-item"><span>●</span> Disabled communities are systematically underrepresented in emergency plans</span>
+    <span class="ticker-item"><span>●</span> Renters have no control over HVAC systems or building adaptation</span>
+    <span class="ticker-item"><span>●</span> Climate risk is not just about weather — it's about who can recover</span>
+    <!-- duplicate for seamless loop -->
+    <span class="ticker-item" aria-hidden="true"><span>●</span> Heat is the deadliest U.S. climate hazard</span>
+    <span class="ticker-item" aria-hidden="true"><span>●</span> <span data-fill="minority-gap">Philadelphia tracts with more residents of color score higher</span></span>
+    <span class="ticker-item" aria-hidden="true"><span>●</span> <span data-fill="high-share">Most Philadelphia tracts score High or Critical nationally</span></span>
+    <span class="ticker-item" aria-hidden="true"><span>●</span> <span data-fill="disabled-gap">Tracts with more Disabled residents carry more climate burden</span></span>
+    <span class="ticker-item" aria-hidden="true"><span>●</span> Disabled communities are systematically underrepresented in emergency plans</span>
+    <span class="ticker-item" aria-hidden="true"><span>●</span> Renters have no control over HVAC systems or building adaptation</span>
+    <span class="ticker-item" aria-hidden="true"><span>●</span> Climate risk is not just about weather — it's about who can recover</span>
+  </div>
+</div>
+
+<!-- ── LOOKUP TOOL ── -->
+<section class="lookup-section" id="lookup">
+  <div class="section-label">Neighborhood Lookup</div>
+  <h2>What's Your<br/>Neighborhood's Score?</h2>
+  <p style="color: var(--muted); max-width: 560px; font-size: 1rem; line-height: 1.8;">
+    Enter a Philadelphia ZIP code to see the Climate Burden Index for every census tract in it: the overall score, tier, the five components, and what drives burden there.
+  </p>
+  <p class="lookup-notice" id="lookup-notice" style="max-width: 560px; font-size: 0.95rem; line-height: 1.7; border-left: 3px solid var(--accent); padding-left: 1rem;">
+    <strong>Philadelphia pilot.</strong> Scores cover Philadelphia's census tracts, each ranked against every U.S. census tract with residents. Other cities are next.
+  </p>
+
+  <div class="lookup-input-row">
+    <label for="zip-input" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">ZIP code</label>
+    <input class="lookup-input" id="zip-input" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="Philadelphia ZIP code — e.g. 19148" maxlength="5" />
+    <button class="lookup-btn" onclick="lookupZip()">Look Up →</button>
+  </div>
+
+  <div id="result-container" aria-live="polite">
+    <div class="result-card" id="result-card">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ── METHODOLOGY ── -->
+<div class="methodology-strip" id="methodology">
+  <div class="method-left">
+    <div class="section-label">The Methodology</div>
+    <h2>Five Variables.<br/>One Score.</h2>
+    <p>
+      The CBI is not politically neutral. It is built on the documented reality that communities of color, low-income communities, Disabled communities, and communities with limited English proficiency bear disproportionate climate burdens they did not create.
+    </p>
+    <p>
+      Every weight decision and variable selection reflects that baseline. The Social Vulnerability Index is weighted highest because adaptive capacity — the ability to prepare, respond, and recover — determines outcomes more than physical exposure alone.
+    </p>
+    <a href="https://github.com/meyeringn/dcvi/blob/main/burden/methodology.md" target="_blank" class="btn btn-ghost" style="margin-top: 1rem;" rel="noopener">
+      Read Full Methodology →
+    </a>
+  </div>
+
+  <div class="method-right">
+    <table class="variable-table">
+      <thead>
+        <tr>
+          <th>Variable</th>
+          <th>Weight</th>
+          <th>Source</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>🏘️ Social Vulnerability</td>
+          <td>25%</td>
+          <td>CDC/ATSDR SVI 2022</td>
+        </tr>
+        <tr>
+          <td>🌡️ Heat Exposure</td>
+          <td>22%</td>
+          <td>CDC EJI 2024: extreme heat days + housing age</td>
+        </tr>
+        <tr>
+          <td>🌊 Flood Risk</td>
+          <td>20%</td>
+          <td>CDC EJI 2024 (from FEMA National Risk Index)</td>
+        </tr>
+        <tr>
+          <td>💨 Air Quality</td>
+          <td>18%</td>
+          <td>CDC EJI 2024: ozone + diesel particulate matter</td>
+        </tr>
+        <tr>
+          <td>🏠 Housing Instability</td>
+          <td>15%</td>
+          <td>CDC/ATSDR SVI 2022: cost burden + crowding</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div style="margin-top: 2rem; padding: 1.25rem; border: 1px solid var(--border); background: rgba(230,57,70,0.05);">
+      <div style="font-family: var(--mono); font-size: 0.65rem; color: var(--accent); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.75rem;">Equity Validation</div>
+      <p style="font-size: 0.9rem; color: var(--muted); line-height: 1.7;">
+        <span id="audit-text">In Philadelphia, tracts with more Disabled residents, more residents of color and more low-income households score higher — documenting real-world disparities, not methodological artifacts.</span>
+        These audits run as automated tests every time the data is rebuilt.
+        <a href="https://github.com/meyeringn/dcvi/blob/main/burden/tests/test_scores.py" target="_blank" style="color: var(--text); text-decoration: underline;" rel="noopener">View the audit tests →</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- ── TIER LEGEND ── -->
+<section class="tier-section">
+  <div class="section-label">Score Interpretation</div>
+  <h2>Five Tiers.<br/>Plain Language.</h2>
+  <div class="tier-grid">
+    <div class="tier-cell critical">
+      <div class="tier-range">80–100</div>
+      <div class="tier-name">Critical</div>
+      <div class="tier-desc">Top fifth of national climate burden. Priority for adaptation planning and federal resilience investment.</div>
+    </div>
+    <div class="tier-cell high">
+      <div class="tier-range">60–79</div>
+      <div class="tier-name">High</div>
+      <div class="tier-desc">Significantly above-average cumulative burden. Enhanced environmental review warranted for new industrial siting.</div>
+    </div>
+    <div class="tier-cell elevated">
+      <div class="tier-range">40–59</div>
+      <div class="tier-name">Elevated</div>
+      <div class="tier-desc">Moderate burden with multiple compounding risk factors present. Include in regional vulnerability mapping.</div>
+    </div>
+    <div class="tier-cell moderate">
+      <div class="tier-range">20–39</div>
+      <div class="tier-name">Moderate</div>
+      <div class="tier-desc">Below-average burden with some risk factors. Standard review process with monitoring.</div>
+    </div>
+    <div class="tier-cell lower">
+      <div class="tier-range">0–19</div>
+      <div class="tier-name">Lower</div>
+      <div class="tier-desc">Bottom quintile national climate burden. Risk factors still present; lower relative to national distribution.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EQUITY STATEMENT ── -->
+<section class="equity-section">
+  <div class="equity-inner">
+    <div class="section-label">Why This Exists</div>
+    <blockquote>
+      "A neighborhood's climate risk is never just about weather. It's about who has the resources to prepare for and recover from it."
+    </blockquote>
+    <p>
+      I was born Disabled. My wife acquired disabilities and is now chronically ill. We live in Philadelphia and depend on SEPTA — a transit system that is underfunded, aging, and increasingly climate-stressed.
+    </p>
+    <p>
+      When I designed the Social Vulnerability weight at 25% — the highest in the index — I was thinking about what it means to not be able to evacuate during a flood because the accessible transit routes are flooded. The CBI treats Disabled communities as a primary equity concern, not a footnote.
+    </p>
+    <p>
+      Every methodology decision is documented and open to critique. If you disagree with a decision, open an issue. That is the point of open source.
+    </p>
+    <a href="https://github.com/meyeringn/dcvi/blob/main/burden/about-the-author.md" target="_blank" class="btn btn-ghost" style="margin-top: 1.5rem;" rel="noopener">Read About the Author →</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p>Climate Burden Index v1.0 · Built in Philadelphia · <a href="https://github.com/meyeringn/dcvi/tree/main/burden" target="_blank" rel="noopener">github.com/meyeringn/dcvi</a></p>
+  <ul class="footer-links">
+    <li><a href="https://github.com/meyeringn/dcvi/blob/main/burden/methodology.md" target="_blank" rel="noopener">Methodology</a></li>
+    <li><a href="https://github.com/meyeringn/dcvi/blob/main/burden/data-sources.md" target="_blank" rel="noopener">Data Sources</a></li>
+    <li><a href="https://github.com/meyeringn/dcvi#-contributing--partnership" target="_blank" rel="noopener">Contribute</a></li>
+    <li><a href="https://github.com/meyeringn" target="_blank" rel="noopener">GitHub</a></li>
+  </ul>
+</footer>
+
+<script>
+  // Real Climate Burden Index scores for Philadelphia, built by
+  // scripts/build_scores.py from CDC/ATSDR EJI 2024 and SVI 2022.
+  const DATA_URL = 'data/cbi-philadelphia.json';
+  let CBI = null;
+
+  const TIER_COLORS = {
+    'critical': '#e63946',
+    'high':     '#f4a261',
+    'elevated': '#e9c46a',
+    'moderate': '#52b788',
+    'lower':    '#4a5568',
+  };
+
+  function esc(v) {
+    return String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function tierFor(score) {
+    if (score >= 80) return ['Critical', 'critical'];
+    if (score >= 60) return ['High', 'high'];
+    if (score >= 40) return ['Elevated', 'elevated'];
+    if (score >= 20) return ['Moderate', 'moderate'];
+    return ['Lower', 'lower'];
+  }
+
+  function placeName(t) {
+    return t.neighborhood ? `${t.neighborhood} · ${t.tract}` : t.tract;
+  }
+
+  async function loadData() {
+    if (CBI) return CBI;
+    const res = await fetch(DATA_URL);
+    if (!res.ok) throw new Error('data ' + res.status);
+    CBI = await res.json();
+    return CBI;
+  }
+
+  function fillStats(d) {
+    const scored = Object.values(d.tracts).filter(t => t.score !== null);
+    const high = scored.filter(t => t.score >= 60).length;
+    const gap = key => {
+      const vals = scored.filter(t => t.context[key] !== null).map(t => t.context[key]).sort((a, b) => a - b);
+      const mid = vals.length % 2 ? vals[(vals.length - 1) / 2] : (vals[vals.length / 2 - 1] + vals[vals.length / 2]) / 2;
+      const avg = xs => xs.reduce((a, b) => a + b, 0) / xs.length;
+      const above = scored.filter(t => t.context[key] !== null && t.context[key] > mid).map(t => t.score);
+      const rest = scored.filter(t => t.context[key] !== null && t.context[key] <= mid).map(t => t.score);
+      return Math.round(avg(above) - avg(rest));
+    };
+    const set = (sel, text) => document.querySelectorAll(sel).forEach(el => { el.textContent = text; });
+    set('#stat-scored', scored.length.toLocaleString('en-US'));
+    const compared = (d.compared_against.match(/[\d,]+/) || [''])[0];
+    if (compared) set('#stat-compared', compared);
+    set('[data-fill="high-share"]', `${high} of ${scored.length} Philadelphia tracts score High or Critical nationally`);
+    set('[data-fill="minority-gap"]', `Philadelphia tracts with more residents of color score ${gap('percent_minority')} points higher`);
+    set('[data-fill="disabled-gap"]', `Philadelphia tracts with more Disabled residents score ${gap('percent_disabled')} points higher`);
+    set('#audit-text', `In Philadelphia, tracts above the city median for Disabled residents score ${gap('percent_disabled')} points higher, for residents of color ${gap('percent_minority')} points higher, and for low-income households ${gap('percent_below_200pct_poverty')} points higher — documenting real-world disparities, not methodological artifacts.`);
+  }
+
+  function tractDetail(geoid) {
+    const t = CBI.tracts[geoid];
+    const color = TIER_COLORS[t.tier_class];
+    let bars = '';
+    for (const [name, val] of Object.entries(t.components)) {
+      bars += `
+        <div class="component-row">
+          <div class="component-name">${esc(name)}</div>
+          <div class="bar-track" role="img" aria-label="${esc(name)}: ${val} out of 100">
+            <div class="bar-fill" data-width="${val}" style="background: ${color};"></div>
+          </div>
+          <div class="component-value">${val}</div>
+        </div>`;
+    }
+    const local = t.local_driver
+      ? `<div class="result-driver"><strong>What sets this tract apart in Philadelphia:</strong> ${esc(t.local_driver)} — the component where it sits furthest above the city's median, and the most locally actionable lever.</div>`
+      : '';
+    return `
+      <div class="result-header">
+        <div>
+          <div class="result-location">${esc(placeName(t))}</div>
+          <div class="result-score-big" style="color: ${color};">${t.score.toFixed(1)}</div>
+          <div class="result-tier-badge" style="color: ${color}; border-color: ${color};">${esc(t.tier)} Burden</div>
+        </div>
+        <div class="result-plain-english">This tract carries more cumulative climate burden than ${Math.round(t.score)}% of U.S. census tracts with residents. About ${t.population.toLocaleString('en-US')} people live here.</div>
+      </div>
+      <div class="components-label">Component Scores (0–100 national percentile)</div>
+      ${bars}
+      <div class="result-driver"><strong>Highest national ranking:</strong> ${esc(t.primary_driver)}.</div>
+      ${local}`;
+  }
+
+  function showTract(geoid) {
+    const panel = document.getElementById('tract-detail');
+    panel.innerHTML = tractDetail(geoid);
+    document.querySelectorAll('.tract-row button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.geoid === geoid)));
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      panel.querySelectorAll('.bar-fill').forEach(bar => { bar.style.width = bar.dataset.width + '%'; });
+    }));
+    panel.focus();
+  }
+
+  async function lookupZip() {
+    const zip = document.getElementById('zip-input').value.trim();
+    const container = document.getElementById('result-container');
+    const card = document.getElementById('result-card');
+    container.style.display = 'block';
+
+    if (!/^\d{5}$/.test(zip)) {
+      card.innerHTML = `<p style="font-family: var(--mono); color: var(--accent); font-size: 0.8rem;">Please enter a valid 5-digit ZIP code.</p>`;
+      return;
+    }
+
+    try {
+      await loadData();
+    } catch {
+      card.innerHTML = `<p class="result-plain-english">The score data couldn't load. Please refresh the page and try again.</p>`;
+      return;
+    }
+
+    const z = CBI.zips[zip];
+    if (!z) {
+      card.innerHTML = `
+        <p class="result-plain-english">ZIP ${esc(zip)} isn't in the Philadelphia pilot.</p>
+        <p style="color: var(--muted); margin-top: 1rem;">Scores currently cover Philadelphia County. Try a Philadelphia ZIP code such as 19133, 19146 or 19153.</p>`;
+      return;
+    }
+
+    const rows = z.tracts.map(g => [g, CBI.tracts[g]])
+      .sort((a, b) => (b[1].score ?? -1) - (a[1].score ?? -1));
+    const scored = rows.filter(([, t]) => t.score !== null);
+    const summary = z.weighted_score !== null
+      ? (() => { const [tier, cls] = tierFor(z.weighted_score); return `
+          <div class="result-header">
+            <div>
+              <div class="result-location">ZIP ${esc(zip)} · ${scored.length} census tract${scored.length === 1 ? '' : 's'} with residents</div>
+              <div class="result-score-big" style="color: ${TIER_COLORS[cls]};">${z.weighted_score.toFixed(1)}</div>
+              <div class="result-tier-badge" style="color: ${TIER_COLORS[cls]}; border-color: ${TIER_COLORS[cls]};">${tier} Burden</div>
+            </div>
+            <div class="result-plain-english">Population-weighted average for the tracts in this ZIP code. Burden can vary a lot from tract to tract, so check each one below.</div>
+          </div>`; })()
+      : `<p class="result-plain-english">No tracts with residents were found in ZIP ${esc(zip)}.</p>`;
+
+    const table = `
+      <table class="variable-table" style="margin-top: 1.5rem; width: 100%;">
+        <caption style="text-align: left; color: var(--muted); padding-bottom: 0.5rem;">Census tracts in ZIP ${esc(zip)}, highest burden first</caption>
+        <thead><tr><th scope="col">Tract</th><th scope="col">Score</th><th scope="col">Tier</th><th scope="col">Details</th></tr></thead>
+        <tbody>
+          ${rows.map(([g, t]) => `
+            <tr class="tract-row">
+              <th scope="row" style="font-weight: normal; text-align: left;">${esc(placeName(t))}</th>
+              <td>${t.score === null ? '—' : t.score.toFixed(1)}</td>
+              <td>${t.score === null ? esc(t.reason) : esc(t.tier)}</td>
+              <td>${t.score === null ? '' : `<button type="button" class="lookup-btn" style="padding: 0.35rem 0.75rem; font-size: 0.8rem;" data-geoid="${g}" aria-pressed="false" aria-controls="tract-detail" aria-label="Show details for ${esc(placeName(t))}">Show</button>`}</td>
+            </tr>`).join('')}
+        </tbody>
+      </table>`;
+
+    card.innerHTML = summary + `<div id="tract-detail" tabindex="-1" style="margin-top: 1.5rem; outline: none;"></div>` + table +
+      `<p style="color: var(--muted); font-size: 0.8rem; margin-top: 1rem;">Data: CDC/ATSDR EJI 2024 and SVI 2022; ZIP-to-tract matching from the 2020 Census. Built ${esc(CBI.built)}.</p>`;
+    card.querySelectorAll('.tract-row button').forEach(b => b.addEventListener('click', () => showTract(b.dataset.geoid)));
+    if (scored.length) {
+      document.getElementById('tract-detail').innerHTML = tractDetail(scored[0][0]);
+      card.querySelector(`button[data-geoid="${scored[0][0]}"]`).setAttribute('aria-pressed', 'true');
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        card.querySelectorAll('.bar-fill').forEach(bar => { bar.style.width = bar.dataset.width + '%'; });
+      }));
+    }
+  }
+
+  document.getElementById('zip-input').addEventListener('keydown', e => {
+    if (e.key === 'Enter') lookupZip();
+  });
+  loadData().then(fillStats).catch(() => {});
+
+  // WCAG 2.2.2: moving content can be paused.
+  document.getElementById('ticker-toggle').addEventListener('click', e => {
+    const paused = document.getElementById('ticker').classList.toggle('paused');
+    e.currentTarget.setAttribute('aria-pressed', String(paused));
+    e.currentTarget.textContent = paused ? 'Play' : 'Pause';
+  });
+</script>
+</body>
+</html>
